@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "purpose": "Optional area linkage for Skala Kallirachis only, not a beach edit",
+  "status": "proposal_only",
+  "target_area": "skala-kallirachis",
+  "target_beach_file": null,
+  "target_beach_slug": null,
+  "section": "restaurants",
+  "card": {
+    "id": "black-aroma",
+    "slug": "black-aroma",
+    "name": "Black Aroma",
+    "category": "restaurants",
+    "subcategory": "cafe-restaurant",
+    "data_path": "destinations/thassos/restaurants/black-aroma/restaurant.json",
+    "lat": 40.70826007280236,
+    "lng": 24.53427507333826,
+    "cover": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+    "featured": false
+  },
+  "implementation_note": "Add one catalog entry to Restaurants; if the portal has a café filter use cafe-restaurant subcategory, not a duplicate listing. No beach JSON to patch."
+}

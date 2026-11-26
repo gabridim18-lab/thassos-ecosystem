@@ -1,0 +1,68 @@
+{
+  "id": "miltos-restaurant",
+  "slug": "miltos-restaurant",
+  "type": "restaurant",
+  "category": "restaurants",
+  "subcategory": "traditional-greek-taverna",
+  "zone": "skala-kallirachis",
+  "beachSlug": null,
+  "beachName": null,
+  "name": {
+    "ro": "Miltos Restaurant",
+    "en": "Miltos Restaurant",
+    "el": "Μίλτος Restaurant",
+    "de": "Miltos Restaurant",
+    "bg": "Miltos Restaurant",
+    "sr": "Miltos Restaurant"
+  },
+  "titleEn": "Miltos Restaurant",
+  "titleRo": "Miltos Restaurant",
+  "shortDescription": {
+    "ro": "Tavernă grecească tradițională în Skala Kallirachis, aproape de port, apreciată pentru pește, fructe de mare și preparate locale servite într-o atmosferă relaxată.",
+    "en": "Traditional Greek taverna in Skala Kallirachis, near the harbour, known for fish, seafood, grilled dishes and a relaxed local atmosphere.",
+    "el": "Παραδοσιακή ελληνική ταβέρνα στη Σκάλα Καλλιράχης, κοντά στο λιμάνι, με ψάρια, θαλασσινά, ψητά και χαλαρή ατμόσφαιρα.",
+    "de": "Traditionelle griechische Taverne in Skala Kallirachis nahe dem Hafen mit Fisch, Meeresfrüchten, Grillgerichten und entspannter Atmosphäre.",
+    "bg": "Традиционна гръцка таверна в Скала Калирахис близо до пристанището, с риба, морски дарове, ястия на скара и спокойна атмосфера.",
+    "sr": "Tradicionalna grčka taverna u Skali Kalirahi, blizu luke, poznata po ribi, morskim plodovima, jelima sa roštilja i opuštenoj atmosferi."
+  },
+  "cuisine": [
+    "greek",
+    "mediterranean",
+    "seafood",
+    "grill"
+  ],
+  "tags": [
+    "traditional_taverna",
+    "near_harbour",
+    "outdoor_terrace",
+    "seafood",
+    "greek_food"
+  ],
+  "cover": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+  "image": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+  "latitude": null,
+  "longitude": null,
+  "rating": null,
+  "ratingCapturedAt": "2026-11-18",
+  "ratingNotLive": true,
+  "reviewCount": null,
+  "price": null,
+  "priceRangeIndicativeEUR": [
+    15,
+    20
+  ],
+  "partner": false,
+  "featured": false,
+  "active": false,
+  "mediaMissing": true,
+  "detailPath": "destinations/thassos/restaurants/miltos-restaurant/restaurant.json",
+  "needsVerification": [
+    "overlapping_photos_other_venue",
+    "hero_photo_attribution",
+    "photo_publication_rights",
+    "exact_location_coordinates",
+    "opening_hours",
+    "menu_prices",
+    "reservation_conditions"
+  ]
+}

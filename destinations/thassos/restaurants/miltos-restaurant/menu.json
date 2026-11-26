@@ -1,0 +1,25 @@
+{
+  "restaurantId": "miltos-restaurant",
+  "restaurantName": "Miltos Restaurant",
+  "status": "not_provided",
+  "currentMenuAvailable": false,
+  "pricesConfirmed": false,
+  "publicMenuEnabled": false,
+  "publicPricesEnabled": false,
+  "currency": "EUR",
+  "sections": [],
+  "products": [],
+  "cuisineMentionedInReviewsNotVerifiedMenu": [
+    "grilled fish",
+    "fried small fish",
+    "calamari",
+    "octopus",
+    "soutzoukakia"
+  ],
+  "notes": "No official itemized menu for Miltos has been provided. Never infer daily availability, ingredients, allergens or item prices from restaurant photos or reviews.",
+  "ordering": {
+    "enabled": false,
+    "ordersOnSunbeds": false,
+    "onlinePayments": false
+  }
+}

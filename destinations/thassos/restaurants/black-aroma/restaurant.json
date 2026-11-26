@@ -1,0 +1,341 @@
+{
+  "schemaVersion": "1.0",
+  "id": "black-aroma",
+  "slug": "black-aroma",
+  "type": "restaurant",
+  "category": "restaurants",
+  "subcategory": "cafe-restaurant",
+  "zone": "skala-kallirachis",
+  "beachSlug": null,
+  "beachName": null,
+  "beachAliases": [],
+  "beachLink": {
+    "slug": null,
+    "label": null,
+    "relationship": "near_coastal_promenade_not_on_beach",
+    "status": "not_assigned",
+    "note": "Black Aroma is an all-day café/restaurant in Skala Kallirachis; no beach entity to patch."
+  },
+  "name": "Black Aroma",
+  "titleEn": "Black Aroma",
+  "titleRo": "Black Aroma",
+  "translations": {
+    "ro": {
+      "name": "Black Aroma",
+      "shortDescription": "Cafenea și restaurant în Skala Kallirachis, cu cafea, pizza, clătite, preparate pentru brunch și cocktailuri, într-un cadru relaxat aproape de mare.",
+      "description": "În Skala Kallirachis, pe coasta de vest a insulei Thassos, Black Aroma îmbină atmosfera unei cafenele primitoare cu opțiunile unui restaurant pentru întreaga zi. Terasa deschisă, mobilierul confortabil și interiorul contemporan oferă locuri plăcute pentru o pauză la cafea, un prânz lejer sau o întâlnire seara, la mică distanță de promenada de lângă mare.\n\nOferta prezentată în materialele localului include cafea grecească, espresso, cappuccino, frappé, mic dejun și brunch, omlete, baghete, pizza, paste, salate și gustări. Pentru ceva dulce, apar în selecție clătite, waffles, înghețată și deserturi, iar pentru o seară relaxată există băuturi și cocktailuri. Preparatele și disponibilitatea lor pot varia în timp.\n\nCu locuri atât în interior, cât și pe terasă, Black Aroma poate fi o oprire potrivită pentru cupluri, familii sau grupuri de prieteni care explorează Skala Kallirachis — de la prima cafea a dimineții până la o gustare ori o băutură spre seară."
+    },
+    "en": {
+      "name": "Black Aroma",
+      "shortDescription": "All-day café and restaurant in Skala Kallirachis for coffee, pizza, crepes, brunch favourites and cocktails in a relaxed setting near the sea.",
+      "description": "In Skala Kallirachis on the west coast of Thassos, Black Aroma brings together the easy-going feel of a neighbourhood café and the variety of an all-day restaurant. Its open-air terrace, comfortable seating and contemporary interior make it an inviting place for a morning coffee, a casual meal or an evening with friends, close to the waterfront promenade.\n\nThe venue’s available menu material features Greek coffee, espresso, cappuccino and frappé alongside breakfast and brunch dishes, omelettes, baguettes, pizza, pasta, salads and light bites. Sweet choices include crepes, waffles, ice cream and desserts, while drinks and cocktails complete the café-bar experience. Selections and availability may change over time.\n\nWith indoor seating and a welcoming terrace, Black Aroma suits couples, families and friends taking a break while exploring Skala Kallirachis — whether for a first coffee, an easy lunch or a refreshing drink later in the day."
+    },
+    "el": {
+      "name": "Black Aroma",
+      "shortDescription": "Καφέ και εστιατόριο όλη την ημέρα στη Σκάλα Καλλιράχης, με καφέ, πίτσα, κρέπες, επιλογές brunch και κοκτέιλ κοντά στη θάλασσα.",
+      "description": "Στη Σκάλα Καλλιράχης, στη δυτική ακτή της Θάσου, το Black Aroma συνδυάζει τη χαλαρή ατμόσφαιρα ενός καφέ με τις επιλογές ενός εστιατορίου για όλη την ημέρα. Η υπαίθρια βεράντα, τα άνετα καθίσματα και ο σύγχρονος εσωτερικός χώρος δημιουργούν ένα φιλόξενο περιβάλλον για πρωινό καφέ, ένα ελαφρύ γεύμα ή μια βραδινή συνάντηση, κοντά στον παραλιακό πεζόδρομο.\n\nΣτο διαθέσιμο υλικό του καταλόγου παρουσιάζονται ελληνικός καφές, εσπρέσο, καπουτσίνο και φραπέ, καθώς και επιλογές πρωινού και brunch, ομελέτες, μπαγκέτες, πίτσα, ζυμαρικά, σαλάτες και σνακ. Για κάτι γλυκό υπάρχουν κρέπες, βάφλες, παγωτό και επιδόρπια, ενώ η ποικιλία συμπληρώνεται από ποτά και κοκτέιλ. Οι επιλογές και η διαθεσιμότητα ενδέχεται να αλλάζουν.\n\nΜε θέσεις μέσα και έξω, το Black Aroma είναι μια ευχάριστη στάση για ζευγάρια, οικογένειες και παρέες που ανακαλύπτουν τη Σκάλα Καλλιράχης, από τον πρωινό καφέ έως ένα χαλαρό ποτό το βράδυ."
+    },
+    "de": {
+      "name": "Black Aroma",
+      "shortDescription": "Ganztägiges Café und Restaurant in Skala Kallirachis mit Kaffee, Pizza, Crêpes, Brunch und Cocktails in Meeresnähe.",
+      "description": "In Skala Kallirachis an der Westküste von Thassos verbindet Black Aroma die entspannte Atmosphäre eines Cafés mit der Auswahl eines ganztägig geöffneten Restaurants. Die Außenterrasse, bequeme Sitzplätze und der modern gestaltete Innenbereich laden zum Morgenkaffee, zu einem unkomplizierten Essen oder zu einem Treffen am Abend ein, unweit der Uferpromenade.\n\nDie verfügbaren Menüunterlagen zeigen griechischen Kaffee, Espresso, Cappuccino und Frappé sowie Frühstücks- und Brunchgerichte, Omeletts, Baguettes, Pizza, Pasta, Salate und Snacks. Wer es süß mag, findet Crêpes, Waffeln, Eis und Desserts; dazu kommen Getränke und Cocktails. Auswahl und Verfügbarkeit können sich mit der Zeit ändern.\n\nMit Sitzplätzen drinnen und draußen ist Black Aroma ein angenehmer Zwischenstopp für Paare, Familien und Freundesgruppen, die Skala Kallirachis entdecken – vom ersten Kaffee bis zu einem entspannten Getränk am Abend."
+    },
+    "bg": {
+      "name": "Black Aroma",
+      "shortDescription": "Кафене и ресторант за целия ден в Скала Калирахис с кафе, пица, палачинки, брънч и коктейли близо до морето.",
+      "description": "В Скала Калирахис, на западния бряг на Тасос, Black Aroma съчетава спокойната атмосфера на кафене с разнообразието на ресторант за целия ден. Откритата тераса, удобните места за сядане и модерният интериор го превръщат в приятно място за сутрешно кафе, непринуден обяд или вечерна среща с приятели, недалеч от крайбрежната алея.\n\nВ наличните материали от менюто са представени гръцко кафе, еспресо, капучино и фрапе, както и закуски и брънч, омлети, багети, пици, паста, салати и леки хапвания. За любителите на сладкото има палачинки, гофрети, сладолед и десерти, а напитките и коктейлите допълват преживяването. Изборът и наличността могат да се променят.\n\nС места на закрито и открито Black Aroma е удобна спирка за двойки, семейства и приятели, които разглеждат Скала Калирахис – от първото кафе до спокойна вечерна напитка."
+    },
+    "sr": {
+      "name": "Black Aroma",
+      "shortDescription": "Kafić i restoran tokom celog dana u Skali Kalirahi, sa kafom, picom, palačinkama, brunč jelima i koktelima blizu mora.",
+      "description": "U Skali Kalirahi, na zapadnoj obali Tasosa, Black Aroma spaja opuštenu atmosferu kafića sa raznovrsnom ponudom restorana tokom celog dana. Otvorena terasa, udobna sedišta i savremeno uređen enterijer prijatni su za jutarnju kafu, lagani obrok ili večernje druženje, nedaleko od šetališta uz more.\n\nU dostupnim materijalima sa menija nalaze se grčka kafa, espreso, kapućino i frape, kao i doručak i brunč, omleti, bageti, pice, testenina, salate i užine. Za ljubitelje slatkiša tu su palačinke, vafli, sladoled i deserti, dok pića i kokteli zaokružuju ponudu. Izbor i dostupnost mogu se menjati.\n\nSa mestima u zatvorenom i na terasi, Black Aroma je prijatna stanica za parove, porodice i prijatelje koji istražuju Skalu Kalirahi — od prve jutarnje kafe do opuštenog pića uveče."
+    }
+  },
+  "title": {
+    "ro": "Black Aroma",
+    "en": "Black Aroma",
+    "el": "Black Aroma",
+    "de": "Black Aroma",
+    "bg": "Black Aroma",
+    "sr": "Black Aroma"
+  },
+  "shortDescription": {
+    "ro": "Cafenea și restaurant în Skala Kallirachis, cu cafea, pizza, clătite, preparate pentru brunch și cocktailuri, într-un cadru relaxat aproape de mare.",
+    "en": "All-day café and restaurant in Skala Kallirachis for coffee, pizza, crepes, brunch favourites and cocktails in a relaxed setting near the sea.",
+    "el": "Καφέ και εστιατόριο όλη την ημέρα στη Σκάλα Καλλιράχης, με καφέ, πίτσα, κρέπες, επιλογές brunch και κοκτέιλ κοντά στη θάλασσα.",
+    "de": "Ganztägiges Café und Restaurant in Skala Kallirachis mit Kaffee, Pizza, Crêpes, Brunch und Cocktails in Meeresnähe.",
+    "bg": "Кафене и ресторант за целия ден в Скала Калирахис с кафе, пица, палачинки, брънч и коктейли близо до морето.",
+    "sr": "Kafić i restoran tokom celog dana u Skali Kalirahi, sa kafom, picom, palačinkama, brunč jelima i koktelima blizu mora."
+  },
+  "description": {
+    "ro": "În Skala Kallirachis, pe coasta de vest a insulei Thassos, Black Aroma îmbină atmosfera unei cafenele primitoare cu opțiunile unui restaurant pentru întreaga zi. Terasa deschisă, mobilierul confortabil și interiorul contemporan oferă locuri plăcute pentru o pauză la cafea, un prânz lejer sau o întâlnire seara, la mică distanță de promenada de lângă mare.\n\nOferta prezentată în materialele localului include cafea grecească, espresso, cappuccino, frappé, mic dejun și brunch, omlete, baghete, pizza, paste, salate și gustări. Pentru ceva dulce, apar în selecție clătite, waffles, înghețată și deserturi, iar pentru o seară relaxată există băuturi și cocktailuri. Preparatele și disponibilitatea lor pot varia în timp.\n\nCu locuri atât în interior, cât și pe terasă, Black Aroma poate fi o oprire potrivită pentru cupluri, familii sau grupuri de prieteni care explorează Skala Kallirachis — de la prima cafea a dimineții până la o gustare ori o băutură spre seară.",
+    "en": "In Skala Kallirachis on the west coast of Thassos, Black Aroma brings together the easy-going feel of a neighbourhood café and the variety of an all-day restaurant. Its open-air terrace, comfortable seating and contemporary interior make it an inviting place for a morning coffee, a casual meal or an evening with friends, close to the waterfront promenade.\n\nThe venue’s available menu material features Greek coffee, espresso, cappuccino and frappé alongside breakfast and brunch dishes, omelettes, baguettes, pizza, pasta, salads and light bites. Sweet choices include crepes, waffles, ice cream and desserts, while drinks and cocktails complete the café-bar experience. Selections and availability may change over time.\n\nWith indoor seating and a welcoming terrace, Black Aroma suits couples, families and friends taking a break while exploring Skala Kallirachis — whether for a first coffee, an easy lunch or a refreshing drink later in the day.",
+    "el": "Στη Σκάλα Καλλιράχης, στη δυτική ακτή της Θάσου, το Black Aroma συνδυάζει τη χαλαρή ατμόσφαιρα ενός καφέ με τις επιλογές ενός εστιατορίου για όλη την ημέρα. Η υπαίθρια βεράντα, τα άνετα καθίσματα και ο σύγχρονος εσωτερικός χώρος δημιουργούν ένα φιλόξενο περιβάλλον για πρωινό καφέ, ένα ελαφρύ γεύμα ή μια βραδινή συνάντηση, κοντά στον παραλιακό πεζόδρομο.\n\nΣτο διαθέσιμο υλικό του καταλόγου παρουσιάζονται ελληνικός καφές, εσπρέσο, καπουτσίνο και φραπέ, καθώς και επιλογές πρωινού και brunch, ομελέτες, μπαγκέτες, πίτσα, ζυμαρικά, σαλάτες και σνακ. Για κάτι γλυκό υπάρχουν κρέπες, βάφλες, παγωτό και επιδόρπια, ενώ η ποικιλία συμπληρώνεται από ποτά και κοκτέιλ. Οι επιλογές και η διαθεσιμότητα ενδέχεται να αλλάζουν.\n\nΜε θέσεις μέσα και έξω, το Black Aroma είναι μια ευχάριστη στάση για ζευγάρια, οικογένειες και παρέες που ανακαλύπτουν τη Σκάλα Καλλιράχης, από τον πρωινό καφέ έως ένα χαλαρό ποτό το βράδυ.",
+    "de": "In Skala Kallirachis an der Westküste von Thassos verbindet Black Aroma die entspannte Atmosphäre eines Cafés mit der Auswahl eines ganztägig geöffneten Restaurants. Die Außenterrasse, bequeme Sitzplätze und der modern gestaltete Innenbereich laden zum Morgenkaffee, zu einem unkomplizierten Essen oder zu einem Treffen am Abend ein, unweit der Uferpromenade.\n\nDie verfügbaren Menüunterlagen zeigen griechischen Kaffee, Espresso, Cappuccino und Frappé sowie Frühstücks- und Brunchgerichte, Omeletts, Baguettes, Pizza, Pasta, Salate und Snacks. Wer es süß mag, findet Crêpes, Waffeln, Eis und Desserts; dazu kommen Getränke und Cocktails. Auswahl und Verfügbarkeit können sich mit der Zeit ändern.\n\nMit Sitzplätzen drinnen und draußen ist Black Aroma ein angenehmer Zwischenstopp für Paare, Familien und Freundesgruppen, die Skala Kallirachis entdecken – vom ersten Kaffee bis zu einem entspannten Getränk am Abend.",
+    "bg": "В Скала Калирахис, на западния бряг на Тасос, Black Aroma съчетава спокойната атмосфера на кафене с разнообразието на ресторант за целия ден. Откритата тераса, удобните места за сядане и модерният интериор го превръщат в приятно място за сутрешно кафе, непринуден обяд или вечерна среща с приятели, недалеч от крайбрежната алея.\n\nВ наличните материали от менюто са представени гръцко кафе, еспресо, капучино и фрапе, както и закуски и брънч, омлети, багети, пици, паста, салати и леки хапвания. За любителите на сладкото има палачинки, гофрети, сладолед и десерти, а напитките и коктейлите допълват преживяването. Изборът и наличността могат да се променят.\n\nС места на закрито и открито Black Aroma е удобна спирка за двойки, семейства и приятели, които разглеждат Скала Калирахис – от първото кафе до спокойна вечерна напитка.",
+    "sr": "U Skali Kalirahi, na zapadnoj obali Tasosa, Black Aroma spaja opuštenu atmosferu kafića sa raznovrsnom ponudom restorana tokom celog dana. Otvorena terasa, udobna sedišta i savremeno uređen enterijer prijatni su za jutarnju kafu, lagani obrok ili večernje druženje, nedaleko od šetališta uz more.\n\nU dostupnim materijalima sa menija nalaze se grčka kafa, espreso, kapućino i frape, kao i doručak i brunč, omleti, bageti, pice, testenina, salate i užine. Za ljubitelje slatkiša tu su palačinke, vafli, sladoled i deserti, dok pića i kokteli zaokružuju ponudu. Izbor i dostupnost mogu se menjati.\n\nSa mestima u zatvorenom i na terasi, Black Aroma je prijatna stanica za parove, porodice i prijatelje koji istražuju Skalu Kalirahi — od prve jutarnje kafe do opuštenog pića uveče."
+  },
+  "cuisine": [
+    "international",
+    "pizza",
+    "pasta",
+    "cafe",
+    "snacks",
+    "desserts"
+  ],
+  "cuisineTypes": [
+    "Cafe",
+    "Pizza",
+    "Pasta",
+    "Breakfast & Brunch",
+    "Desserts",
+    "Cocktails"
+  ],
+  "location": {
+    "country": "Greece",
+    "island": "Thassos",
+    "locality": "Skala Kallirachis",
+    "area": "near waterfront promenade",
+    "address": "EO Thasou Limenarion, Skala Kallirachis 640 10, Greece",
+    "latitude": 40.70826007280236,
+    "longitude": 24.53427507333826
+  },
+  "address": "EO Thasou Limenarion, Skala Kallirachis 640 10, Greece",
+  "displayAddress": "Skala Kallirachis, Thassos, Greece",
+  "coordinates": {
+    "lat": 40.70826007280236,
+    "lng": 24.53427507333826
+  },
+  "phone": "+30 2593 091177",
+  "links": {
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=40.70826007280236%2C24.53427507333826",
+    "website": "https://blackaroma.gr/",
+    "menuWebsite": "https://blackaroma.gr/#menu",
+    "facebook": null,
+    "instagram": null,
+    "booking": null,
+    "phone": "tel:+302593091177"
+  },
+  "google": {
+    "rating": null,
+    "reviewCount": null,
+    "capturedAt": "2026-11-19",
+    "source": "user_provided_google_maps_snapshot",
+    "userReportedReviewCount": 162,
+    "showReviewCount": false,
+    "liveUpdate": false,
+    "showIndividualReviews": false
+  },
+  "rating": null,
+  "ratingSource": "not_displayed_not_live",
+  "price": {
+    "rangePerPersonEUR": null,
+    "source": "user_provided_google_maps_snapshot",
+    "status": "excluded_by_editorial_choice",
+    "showAsCurrent": false
+  },
+  "openingHours": {
+    "rawReported": {
+      "monday": "07:00–01:00",
+      "tuesday": "07:00–01:00",
+      "wednesday": "07:00–01:00",
+      "thursday": "07:00–01:00",
+      "friday": "07:00–03:00",
+      "saturday": "07:00–03:00",
+      "sunday": "07:00–01:00"
+    },
+    "source": "user_provided_google_maps_snapshot",
+    "status": "reported_unverified_seasonal",
+    "confirmedCurrent": false,
+    "showOnPublicPage": false,
+    "showOpenNow": false,
+    "timezone": "Europe/Athens"
+  },
+  "serviceOptions": [
+    "outdoor_seating",
+    "indoor_seating",
+    "dine_in",
+    "takeaway_reported",
+    "delivery_reported"
+  ],
+  "highlights": [
+    "coffee",
+    "crepes",
+    "pizza",
+    "light_meals",
+    "cocktails",
+    "desserts"
+  ],
+  "popularFor": [
+    "breakfast",
+    "brunch",
+    "lunch",
+    "evening_drinks"
+  ],
+  "offerings": [
+    "coffee",
+    "tea",
+    "soft_drinks",
+    "juice",
+    "pizza",
+    "pasta",
+    "crepes",
+    "salads",
+    "burgers",
+    "cocktails",
+    "beer",
+    "wine"
+  ],
+  "diningOptions": [
+    "breakfast",
+    "brunch",
+    "lunch",
+    "dinner",
+    "dessert",
+    "seating",
+    "table_service_reported"
+  ],
+  "amenities": [
+    "bar_on_site",
+    "toilet_reported"
+  ],
+  "atmosphere": [
+    "casual",
+    "cosy",
+    "relaxed"
+  ],
+  "crowd": [
+    "groups",
+    "tourists",
+    "families"
+  ],
+  "planning": [
+    "accepts_reservations_reported"
+  ],
+  "payments": [
+    "credit_cards_reported",
+    "debit_cards_reported",
+    "nfc_payments_reported"
+  ],
+  "children": [
+    "good_for_kids",
+    "high_chairs_reported"
+  ],
+  "parking": [
+    "free_street_parking_reported",
+    "parking_nearby_reported"
+  ],
+  "accessibility": {
+    "reported": [
+      "wheelchair_accessible_car_park",
+      "wheelchair_accessible_entrance",
+      "wheelchair_accessible_seating"
+    ],
+    "confirmedByOwner": false
+  },
+  "pets": [
+    "dogs_allowed_reported"
+  ],
+  "features": [
+    "all_day_cafe",
+    "restaurant",
+    "terrace",
+    "indoor_seating",
+    "coffee",
+    "breakfast_and_brunch",
+    "pizza",
+    "crepes",
+    "cocktails",
+    "near_waterfront"
+  ],
+  "heroImage": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+  "image": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+  "images": [
+    "images/Terasa Black Aroma în lumina mediteraneană.webp",
+    "images/Terasă însorită la malul mării.webp",
+    "images/Interiorul cafenelei Black Aroma.webp",
+    "images/Cafeneaua Black Aroma în lumină caldă.webp",
+    "images/Salată rustică cu pui și crutoane.webp",
+    "images/Clătite triunghiulare cu ciocolată și banane.webp",
+    "images/Masă îmbelșugată cu pizza și delicii crocante.webp",
+    "images/Coșuleț crocant cu nuggets și sosuri.webp",
+    "images/Pizza artizanală cu brânză topită.webp"
+  ],
+  "galleryImages": [
+    "images/Terasa Black Aroma în lumina mediteraneană.webp",
+    "images/Terasă însorită la malul mării.webp",
+    "images/Interiorul cafenelei Black Aroma.webp",
+    "images/Cafeneaua Black Aroma în lumină caldă.webp",
+    "images/Salată rustică cu pui și crutoane.webp",
+    "images/Clătite triunghiulare cu ciocolată și banane.webp",
+    "images/Masă îmbelșugată cu pizza și delicii crocante.webp",
+    "images/Coșuleț crocant cu nuggets și sosuri.webp",
+    "images/Pizza artizanală cu brânză topită.webp"
+  ],
+  "menuImages": [],
+  "menuFile": "menu.json",
+  "menus": {
+    "current": null,
+    "documentation": {
+      "file": "menu.json",
+      "source": "user_supplied_2021_menu_photographs",
+      "showPricesPublicly": false,
+      "historical": true,
+      "label": "Illustrative menu selection; item availability not confirmed"
+    }
+  },
+  "reviews": {
+    "displayIndividualReviews": false,
+    "sourceRatingOnly": false,
+    "individualReviewTextsStored": false
+  },
+  "status": {
+    "content": "prepared_from_user_supplied_data",
+    "photoProvenance": "user_supplied_not_verified",
+    "photos": "awaiting_user_webp_files",
+    "menu": "historical_2021_no_prices",
+    "hours": "reported_unverified",
+    "published": false,
+    "featured": false,
+    "active": false
+  },
+  "partner": false,
+  "featured": false,
+  "active": false,
+  "lastPrepared": "2026-11-19",
+  "seo": {
+    "ro": {
+      "title": "Black Aroma | Skala Kallirachis, Thassos",
+      "description": "Cafenea și restaurant în Skala Kallirachis, cu cafea, pizza, clătite, preparate pentru brunch și cocktailuri, într-un cadru relaxat aproape de mare."
+    },
+    "en": {
+      "title": "Black Aroma | Skala Kallirachis, Thassos",
+      "description": "All-day café and restaurant in Skala Kallirachis for coffee, pizza, crepes, brunch favourites and cocktails in a relaxed setting near the sea."
+    },
+    "el": {
+      "title": "Black Aroma | Σκάλα Καλλιράχης, Θάσος",
+      "description": "Καφέ και εστιατόριο όλη την ημέρα στη Σκάλα Καλλιράχης, με καφέ, πίτσα, κρέπες, επιλογές brunch και κοκτέιλ κοντά στη θάλασσα."
+    },
+    "de": {
+      "title": "Black Aroma | Skala Kallirachis, Thassos",
+      "description": "Ganztägiges Café und Restaurant in Skala Kallirachis mit Kaffee, Pizza, Crêpes, Brunch und Cocktails in Meeresnähe."
+    },
+    "bg": {
+      "title": "Black Aroma | Скала Калирахис, Тасос",
+      "description": "Кафене и ресторант за целия ден в Скала Калирахис с кафе, пица, палачинки, брънч и коктейли близо до морето."
+    },
+    "sr": {
+      "title": "Black Aroma | Skala Kalirahi, Tasos",
+      "description": "Kafić i restoran tokom celog dana u Skali Kalirahi, sa kafom, picom, palačinkama, brunč jelima i koktelima blizu mora."
+    }
+  },
+  "dataNotes": {
+    "category": "Single Restaurants listing with subcategory cafe-restaurant. No duplicate cafe listing.",
+    "photoAttribution": "One supplied photograph shows Miltos Restaurant branding and is excluded from public gallery pending confirmation.",
+    "photoFiles": "10 exact base names preserved with .webp; user supplies binary files; 8 landscape and 2 portrait; never crop/stretch to landscape.",
+    "menu": "Photo menu dates from 2021. The menu.json is indicative and omits all prices. Item availability is not guaranteed for 2026/2027.",
+    "hours": "Reported hours may differ by season; suppress open-now and public hours until checked.",
+    "reviews": "Reported review count is a user-supplied snapshot, not a live verified score.",
+    "beach": "Do not create beach association."
+  }
+}

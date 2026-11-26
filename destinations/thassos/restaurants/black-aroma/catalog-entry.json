@@ -1,0 +1,68 @@
+{
+  "id": "black-aroma",
+  "slug": "black-aroma",
+  "type": "restaurant",
+  "category": "restaurants",
+  "subcategory": "cafe-restaurant",
+  "zone": "skala-kallirachis",
+  "beachSlug": null,
+  "beachName": null,
+  "name": {
+    "ro": "Black Aroma",
+    "en": "Black Aroma",
+    "el": "Black Aroma",
+    "de": "Black Aroma",
+    "bg": "Black Aroma",
+    "sr": "Black Aroma"
+  },
+  "titleEn": "Black Aroma",
+  "titleRo": "Black Aroma",
+  "shortDescription": {
+    "ro": "Cafenea și restaurant în Skala Kallirachis, cu cafea, pizza, clătite, preparate pentru brunch și cocktailuri, într-un cadru relaxat aproape de mare.",
+    "en": "All-day café and restaurant in Skala Kallirachis for coffee, pizza, crepes, brunch favourites and cocktails in a relaxed setting near the sea.",
+    "el": "Καφέ και εστιατόριο όλη την ημέρα στη Σκάλα Καλλιράχης, με καφέ, πίτσα, κρέπες, επιλογές brunch και κοκτέιλ κοντά στη θάλασσα.",
+    "de": "Ganztägiges Café und Restaurant in Skala Kallirachis mit Kaffee, Pizza, Crêpes, Brunch und Cocktails in Meeresnähe.",
+    "bg": "Кафене и ресторант за целия ден в Скала Калирахис с кафе, пица, палачинки, брънч и коктейли близо до морето.",
+    "sr": "Kafić i restoran tokom celog dana u Skali Kalirahi, sa kafom, picom, palačinkama, brunč jelima i koktelima blizu mora."
+  },
+  "cuisine": [
+    "international",
+    "pizza",
+    "pasta",
+    "cafe",
+    "snacks",
+    "desserts"
+  ],
+  "tags": [
+    "cafe",
+    "restaurant",
+    "coffee",
+    "brunch",
+    "pizza",
+    "crepes",
+    "cocktails",
+    "terrace"
+  ],
+  "cover": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+  "image": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+  "latitude": 40.70826007280236,
+  "longitude": 24.53427507333826,
+  "rating": null,
+  "ratingCapturedAt": "2026-11-19",
+  "ratingNotLive": true,
+  "reviewCount": null,
+  "price": null,
+  "priceRangeIndicativeEUR": null,
+  "partner": false,
+  "featured": false,
+  "active": false,
+  "mediaMissing": true,
+  "detailPath": "destinations/thassos/restaurants/black-aroma/restaurant.json",
+  "needsVerification": [
+    "copy_photos",
+    "confirm_image_rights",
+    "verify_one_photo_miltos_attribution",
+    "owner_approve_menu_selection",
+    "confirm_hours"
+  ]
+}

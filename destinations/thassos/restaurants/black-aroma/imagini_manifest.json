@@ -1,0 +1,232 @@
+{
+  "restaurantId": "black-aroma",
+  "updatedAt": "2026-11-19",
+  "photos": [
+    {
+      "order": 1,
+      "role": "hero",
+      "scope": "venue_exterior",
+      "originalFilename": "Terasa Black Aroma în lumina mediteraneană.png",
+      "expectedFilename": "Terasa Black Aroma în lumina mediteraneană.webp",
+      "file": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+      "altEn": "Black Aroma outdoor terrace and entrance, with café seating and branded signs",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 2,
+      "role": "terrace",
+      "scope": "venue_exterior",
+      "originalFilename": "Terasă însorită la malul mării.png",
+      "expectedFilename": "Terasă însorită la malul mării.webp",
+      "file": "images/Terasă însorită la malul mării.webp",
+      "altEn": "Open-air café terrace with woven chairs, shade umbrellas and glimpses of the coast",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 3,
+      "role": "interior",
+      "scope": "venue_interior",
+      "originalFilename": "Interiorul cafenelei Black Aroma.png",
+      "expectedFilename": "Interiorul cafenelei Black Aroma.webp",
+      "file": "images/Interiorul cafenelei Black Aroma.webp",
+      "altEn": "Warmly lit Black Aroma bar, tables and indoor seating",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 4,
+      "role": "interior",
+      "scope": "venue_interior",
+      "originalFilename": "Cafeneaua Black Aroma în lumină caldă.png",
+      "expectedFilename": "Cafeneaua Black Aroma în lumină caldă.webp",
+      "file": "images/Cafeneaua Black Aroma în lumină caldă.webp",
+      "altEn": "Black Aroma seating area looking towards its warmly lit interior",
+      "sourceDimensions": {
+        "width": 1111,
+        "height": 1415
+      },
+      "orientation": "portrait",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 5,
+      "role": "food",
+      "scope": "food_photo",
+      "originalFilename": "Salată rustică cu pui și crutoane.png",
+      "expectedFilename": "Salată rustică cu pui și crutoane.webp",
+      "file": "images/Salată rustică cu pui și crutoane.webp",
+      "altEn": "Salad bowl with chicken, leafy greens, croutons and grated cheese",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 6,
+      "role": "dessert",
+      "scope": "food_photo",
+      "originalFilename": "Clătite triunghiulare cu ciocolată și banane.png",
+      "expectedFilename": "Clătite triunghiulare cu ciocolată și banane.webp",
+      "file": "images/Clătite triunghiulare cu ciocolată și banane.webp",
+      "altEn": "Folded sweet crepes topped with banana slices and chocolate sauce",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 7,
+      "role": "food",
+      "scope": "food_photo",
+      "originalFilename": "Masă îmbelșugată cu pizza și delicii crocante.png",
+      "expectedFilename": "Masă îmbelșugată cu pizza și delicii crocante.webp",
+      "file": "images/Masă îmbelșugată cu pizza și delicii crocante.webp",
+      "altEn": "Table with pizza, Greek-style salad, sweet crepes and fried bites",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 8,
+      "role": "food",
+      "scope": "food_photo",
+      "originalFilename": "Coșuleț crocant cu nuggets și sosuri.png",
+      "expectedFilename": "Coșuleț crocant cu nuggets și sosuri.webp",
+      "file": "images/Coșuleț crocant cu nuggets și sosuri.webp",
+      "altEn": "Breaded bites with potato wedges and a dipping sauce",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 9,
+      "role": "food",
+      "scope": "food_photo",
+      "originalFilename": "Pizza artizanală cu brânză topită.png",
+      "expectedFilename": "Pizza artizanală cu brânză topită.webp",
+      "file": "images/Pizza artizanală cu brânză topită.webp",
+      "altEn": "Close-up of pizza topped with melted cheese, peppers and mushrooms",
+      "sourceDimensions": {
+        "width": 1124,
+        "height": 1399
+      },
+      "orientation": "portrait",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "approved",
+      "includeInPublicGallery": true
+    },
+    {
+      "order": 10,
+      "role": "food",
+      "scope": "attribution_warning",
+      "originalFilename": "Masă de cafenea cu burger și cartofi prăjiți.png",
+      "expectedFilename": "Masă de cafenea cu burger și cartofi prăjiți.webp",
+      "file": "images/Masă de cafenea cu burger și cartofi prăjiți.webp",
+      "altEn": "Burger and fries on a café table; visible material bears Miltos Restaurant branding",
+      "sourceDimensions": {
+        "width": 1536,
+        "height": 1024
+      },
+      "orientation": "landscape",
+      "displayMode": "natural_ratio_no_crop",
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "rightsToPublish": "not_independently_verified",
+      "publicationStatus": "hold_for_verification",
+      "includeInPublicGallery": false
+    }
+  ],
+  "counts": {
+    "submitted": 10,
+    "unique": 10,
+    "landscape": 8,
+    "portrait": 2,
+    "publicGallery": 9,
+    "heldForAttribution": 1,
+    "expectedWebp": 10,
+    "includedInArchive": 0
+  },
+  "hero": "images/Terasa Black Aroma în lumina mediteraneană.webp",
+  "preservedPhotoNamesExceptExtension": true,
+  "originalPhotosConvertedFrom": "png",
+  "optimizedPhotosFormat": "webp",
+  "imageNotes": "All original names are preserved byte-for-byte in base name and only .png -> .webp is changed. Preserve aspect ratio and photo orientation. Do not retouch or change content. The Miltos-branded burger image is held for review.",
+  "expectedFolder": "destinations/thassos/restaurants/black-aroma/images/"
+}

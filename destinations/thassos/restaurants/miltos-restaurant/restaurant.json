@@ -1,0 +1,314 @@
+{
+  "schemaVersion": "1.0",
+  "id": "miltos-restaurant",
+  "slug": "miltos-restaurant",
+  "type": "restaurant",
+  "category": "restaurants",
+  "subcategory": "traditional-greek-taverna",
+  "zone": "skala-kallirachis",
+  "beachSlug": null,
+  "beachName": null,
+  "beachAliases": [],
+  "beachLink": {
+    "slug": null,
+    "label": null,
+    "relationship": "near_harbour_and_central_square",
+    "status": "not_assigned",
+    "note": "Miltos is near the village centre and harbour, not directly on a beach. Do not patch beach records."
+  },
+  "name": "Miltos Restaurant",
+  "titleEn": "Miltos Restaurant",
+  "titleRo": "Miltos Restaurant",
+  "translations": {
+    "ro": {
+      "name": "Miltos Restaurant",
+      "shortDescription": "Tavernă grecească tradițională în Skala Kallirachis, aproape de port, apreciată pentru pește, fructe de mare și preparate locale servite într-o atmosferă relaxată.",
+      "description": "În satul Skala Kallirachis, pe coasta vestică a insulei Thassos, Miltos Restaurant păstrează farmecul unei taverne grecești autentice. Situat aproape de piața centrală și de micul port, este un loc potrivit pentru un prânz fără grabă sau o cină în aer liber, cu atmosfera liniștită a satului și priveliști spre zona portuară.\n\nBucătăria pune accent pe preparate grecești și mediteraneene, cu pește, fructe de mare, calamari, caracatiță și specialități la grătar. Oaspeții au remarcat porțiile generoase, peștii mici prăjiți și preparate tradiționale precum soutzoukakia. O masă aici poate fi completată de o salată grecească și un pahar de vin, în ritmul tihnit al unei vacanțe pe insulă.\n\nMiltos este o alegere plăcută pentru familii, cupluri și grupuri de prieteni care preferă ospitalitatea unei taverne de sat. Restaurantul se află în apropierea portului, nu direct pe nisipul unei plaje."
+    },
+    "en": {
+      "name": "Miltos Restaurant",
+      "shortDescription": "Traditional Greek taverna in Skala Kallirachis, near the harbour, known for fish, seafood, grilled dishes and a relaxed local atmosphere.",
+      "description": "In the village of Skala Kallirachis on the western coast of Thassos, Miltos Restaurant captures the welcoming spirit of a traditional Greek taverna. Set near the central square and small harbour, it is an inviting stop for a leisurely lunch or an open-air dinner, with a peaceful village atmosphere and views towards the waterfront.\n\nThe cuisine focuses on Greek and Mediterranean favourites, particularly fish, seafood, calamari, octopus and grilled dishes. Guests have praised the generous portions, crispy small fried fish and traditional specialities such as soutzoukakia. Pair your meal with a Greek salad or a glass of wine and enjoy an easy-going island dining experience.\n\nWith its friendly, informal setting, Miltos suits families, couples and groups of friends looking for genuine local flavours. It is close to the harbour rather than directly on a sandy beach."
+    },
+    "el": {
+      "name": "Μίλτος Restaurant",
+      "shortDescription": "Παραδοσιακή ελληνική ταβέρνα στη Σκάλα Καλλιράχης, κοντά στο λιμάνι, με ψάρια, θαλασσινά, ψητά και χαλαρή ατμόσφαιρα.",
+      "description": "Στη Σκάλα Καλλιράχης, στη δυτική πλευρά της Θάσου, το Miltos Restaurant προσφέρει τη ζεστή αίσθηση μιας παραδοσιακής ελληνικής ταβέρνας. Βρίσκεται κοντά στην κεντρική πλατεία και το μικρό λιμάνι και αποτελεί ευχάριστη επιλογή για ένα χαλαρό μεσημεριανό γεύμα ή δείπνο σε εξωτερικό χώρο, με την ήρεμη ατμόσφαιρα του χωριού και θέα προς το λιμάνι.\n\nΟι γεύσεις του βασίζονται στην ελληνική και μεσογειακή κουζίνα, με έμφαση στα ψάρια, τα θαλασσινά, τα καλαμάρια, το χταπόδι και τα ψητά. Οι επισκέπτες αναφέρουν γενναιόδωρες μερίδες, τηγανητά μικρά ψάρια και παραδοσιακές επιλογές όπως τα σουτζουκάκια. Μια χωριάτικη σαλάτα ή ένα ποτήρι κρασί συμπληρώνουν όμορφα το γεύμα.\n\nΗ ανεπιτήδευτη φιλοξενία του το καθιστά καλή επιλογή για οικογένειες, ζευγάρια και παρέες που αναζητούν αυθεντικές γεύσεις. Το εστιατόριο βρίσκεται κοντά στο λιμάνι και όχι απευθείας πάνω σε αμμώδη παραλία."
+    },
+    "de": {
+      "name": "Miltos Restaurant",
+      "shortDescription": "Traditionelle griechische Taverne in Skala Kallirachis nahe dem Hafen mit Fisch, Meeresfrüchten, Grillgerichten und entspannter Atmosphäre.",
+      "description": "Im Dorf Skala Kallirachis an der Westküste von Thassos vermittelt das Miltos Restaurant den Charme einer traditionellen griechischen Taverne. In der Nähe des zentralen Platzes und des kleinen Hafens gelegen, lädt es zu einem gemütlichen Mittagessen oder Abendessen im Freien ein – mit ruhiger Dorfatmosphäre und Blick in Richtung Hafen.\n\nDie Küche bietet griechische und mediterrane Spezialitäten, vor allem Fisch, Meeresfrüchte, Calamari, Oktopus und Gegrilltes. Gäste heben die großzügigen Portionen, kleine frittierte Fische und klassische Gerichte wie Soutzoukakia hervor. Ein griechischer Salat oder ein Glas Wein passen gut zu einem entspannten Essen auf der Insel.\n\nDank seiner ungezwungenen, freundlichen Atmosphäre eignet sich Miltos für Familien, Paare und Freundesgruppen, die authentische lokale Küche schätzen. Das Restaurant liegt in Hafennähe und nicht unmittelbar an einem Sandstrand."
+    },
+    "bg": {
+      "name": "Miltos Restaurant",
+      "shortDescription": "Традиционна гръцка таверна в Скала Калирахис близо до пристанището, с риба, морски дарове, ястия на скара и спокойна атмосфера.",
+      "description": "В селището Скала Калирахис, на западния бряг на Тасос, Miltos Restaurant предлага гостоприемната атмосфера на традиционна гръцка таверна. Намира се близо до централния площад и малкото пристанище и е приятно място за спокоен обяд или вечеря на открито, с гледка към крайбрежната зона.\n\nКухнята включва гръцки и средиземноморски специалитети, с акцент върху риба, морски дарове, калмари, октопод и ястия на скара. Посетителите често споменават щедрите порции, дребната пържена риба и традиционни ястия като судзукакия. Гръцка салата или чаша вино допълват приятната атмосфера на островната почивка.\n\nС непринуденото си обслужване Miltos е добър избор за семейства, двойки и приятелски компании, които търсят автентични местни вкусове. Ресторантът е близо до пристанището, а не непосредствено на пясъчен плаж."
+    },
+    "sr": {
+      "name": "Miltos Restaurant",
+      "shortDescription": "Tradicionalna grčka taverna u Skali Kalirahi, blizu luke, poznata po ribi, morskim plodovima, jelima sa roštilja i opuštenoj atmosferi.",
+      "description": "U mestu Skala Kalirahi, na zapadnoj obali Tasosa, Miltos Restaurant čuva šarm tradicionalne grčke taverne. Nalazi se blizu centralnog trga i male luke, pa je prijatno mesto za lagani ručak ili večeru na otvorenom, uz mirnu atmosferu sela i pogled prema luci.\n\nPonuda se oslanja na grčku i mediteransku kuhinju, posebno na ribu, morske plodove, lignje, hobotnicu i specijalitete sa roštilja. Gosti često pohvaljuju obilne porcije, sitnu prženu ribu i tradicionalna jela poput suzoukakije. Uz grčku salatu ili čašu vina obrok postaje pravi mali doživljaj ostrva.\n\nZbog srdačne i neformalne atmosfere Miltos je dobar izbor za porodice, parove i prijatelje koji žele autentične lokalne ukuse. Restoran se nalazi blizu luke, ali ne direktno na peščanoj plaži."
+    }
+  },
+  "title": {
+    "ro": "Miltos Restaurant",
+    "en": "Miltos Restaurant",
+    "el": "Μίλτος Restaurant",
+    "de": "Miltos Restaurant",
+    "bg": "Miltos Restaurant",
+    "sr": "Miltos Restaurant"
+  },
+  "shortDescription": {
+    "ro": "Tavernă grecească tradițională în Skala Kallirachis, aproape de port, apreciată pentru pește, fructe de mare și preparate locale servite într-o atmosferă relaxată.",
+    "en": "Traditional Greek taverna in Skala Kallirachis, near the harbour, known for fish, seafood, grilled dishes and a relaxed local atmosphere.",
+    "el": "Παραδοσιακή ελληνική ταβέρνα στη Σκάλα Καλλιράχης, κοντά στο λιμάνι, με ψάρια, θαλασσινά, ψητά και χαλαρή ατμόσφαιρα.",
+    "de": "Traditionelle griechische Taverne in Skala Kallirachis nahe dem Hafen mit Fisch, Meeresfrüchten, Grillgerichten und entspannter Atmosphäre.",
+    "bg": "Традиционна гръцка таверна в Скала Калирахис близо до пристанището, с риба, морски дарове, ястия на скара и спокойна атмосфера.",
+    "sr": "Tradicionalna grčka taverna u Skali Kalirahi, blizu luke, poznata po ribi, morskim plodovima, jelima sa roštilja i opuštenoj atmosferi."
+  },
+  "description": {
+    "ro": "În satul Skala Kallirachis, pe coasta vestică a insulei Thassos, Miltos Restaurant păstrează farmecul unei taverne grecești autentice. Situat aproape de piața centrală și de micul port, este un loc potrivit pentru un prânz fără grabă sau o cină în aer liber, cu atmosfera liniștită a satului și priveliști spre zona portuară.\n\nBucătăria pune accent pe preparate grecești și mediteraneene, cu pește, fructe de mare, calamari, caracatiță și specialități la grătar. Oaspeții au remarcat porțiile generoase, peștii mici prăjiți și preparate tradiționale precum soutzoukakia. O masă aici poate fi completată de o salată grecească și un pahar de vin, în ritmul tihnit al unei vacanțe pe insulă.\n\nMiltos este o alegere plăcută pentru familii, cupluri și grupuri de prieteni care preferă ospitalitatea unei taverne de sat. Restaurantul se află în apropierea portului, nu direct pe nisipul unei plaje.",
+    "en": "In the village of Skala Kallirachis on the western coast of Thassos, Miltos Restaurant captures the welcoming spirit of a traditional Greek taverna. Set near the central square and small harbour, it is an inviting stop for a leisurely lunch or an open-air dinner, with a peaceful village atmosphere and views towards the waterfront.\n\nThe cuisine focuses on Greek and Mediterranean favourites, particularly fish, seafood, calamari, octopus and grilled dishes. Guests have praised the generous portions, crispy small fried fish and traditional specialities such as soutzoukakia. Pair your meal with a Greek salad or a glass of wine and enjoy an easy-going island dining experience.\n\nWith its friendly, informal setting, Miltos suits families, couples and groups of friends looking for genuine local flavours. It is close to the harbour rather than directly on a sandy beach.",
+    "el": "Στη Σκάλα Καλλιράχης, στη δυτική πλευρά της Θάσου, το Miltos Restaurant προσφέρει τη ζεστή αίσθηση μιας παραδοσιακής ελληνικής ταβέρνας. Βρίσκεται κοντά στην κεντρική πλατεία και το μικρό λιμάνι και αποτελεί ευχάριστη επιλογή για ένα χαλαρό μεσημεριανό γεύμα ή δείπνο σε εξωτερικό χώρο, με την ήρεμη ατμόσφαιρα του χωριού και θέα προς το λιμάνι.\n\nΟι γεύσεις του βασίζονται στην ελληνική και μεσογειακή κουζίνα, με έμφαση στα ψάρια, τα θαλασσινά, τα καλαμάρια, το χταπόδι και τα ψητά. Οι επισκέπτες αναφέρουν γενναιόδωρες μερίδες, τηγανητά μικρά ψάρια και παραδοσιακές επιλογές όπως τα σουτζουκάκια. Μια χωριάτικη σαλάτα ή ένα ποτήρι κρασί συμπληρώνουν όμορφα το γεύμα.\n\nΗ ανεπιτήδευτη φιλοξενία του το καθιστά καλή επιλογή για οικογένειες, ζευγάρια και παρέες που αναζητούν αυθεντικές γεύσεις. Το εστιατόριο βρίσκεται κοντά στο λιμάνι και όχι απευθείας πάνω σε αμμώδη παραλία.",
+    "de": "Im Dorf Skala Kallirachis an der Westküste von Thassos vermittelt das Miltos Restaurant den Charme einer traditionellen griechischen Taverne. In der Nähe des zentralen Platzes und des kleinen Hafens gelegen, lädt es zu einem gemütlichen Mittagessen oder Abendessen im Freien ein – mit ruhiger Dorfatmosphäre und Blick in Richtung Hafen.\n\nDie Küche bietet griechische und mediterrane Spezialitäten, vor allem Fisch, Meeresfrüchte, Calamari, Oktopus und Gegrilltes. Gäste heben die großzügigen Portionen, kleine frittierte Fische und klassische Gerichte wie Soutzoukakia hervor. Ein griechischer Salat oder ein Glas Wein passen gut zu einem entspannten Essen auf der Insel.\n\nDank seiner ungezwungenen, freundlichen Atmosphäre eignet sich Miltos für Familien, Paare und Freundesgruppen, die authentische lokale Küche schätzen. Das Restaurant liegt in Hafennähe und nicht unmittelbar an einem Sandstrand.",
+    "bg": "В селището Скала Калирахис, на западния бряг на Тасос, Miltos Restaurant предлага гостоприемната атмосфера на традиционна гръцка таверна. Намира се близо до централния площад и малкото пристанище и е приятно място за спокоен обяд или вечеря на открито, с гледка към крайбрежната зона.\n\nКухнята включва гръцки и средиземноморски специалитети, с акцент върху риба, морски дарове, калмари, октопод и ястия на скара. Посетителите често споменават щедрите порции, дребната пържена риба и традиционни ястия като судзукакия. Гръцка салата или чаша вино допълват приятната атмосфера на островната почивка.\n\nС непринуденото си обслужване Miltos е добър избор за семейства, двойки и приятелски компании, които търсят автентични местни вкусове. Ресторантът е близо до пристанището, а не непосредствено на пясъчен плаж.",
+    "sr": "U mestu Skala Kalirahi, na zapadnoj obali Tasosa, Miltos Restaurant čuva šarm tradicionalne grčke taverne. Nalazi se blizu centralnog trga i male luke, pa je prijatno mesto za lagani ručak ili večeru na otvorenom, uz mirnu atmosferu sela i pogled prema luci.\n\nPonuda se oslanja na grčku i mediteransku kuhinju, posebno na ribu, morske plodove, lignje, hobotnicu i specijalitete sa roštilja. Gosti često pohvaljuju obilne porcije, sitnu prženu ribu i tradicionalna jela poput suzoukakije. Uz grčku salatu ili čašu vina obrok postaje pravi mali doživljaj ostrva.\n\nZbog srdačne i neformalne atmosfere Miltos je dobar izbor za porodice, parove i prijatelje koji žele autentične lokalne ukuse. Restoran se nalazi blizu luke, ali ne direktno na peščanoj plaži."
+  },
+  "cuisine": [
+    "greek",
+    "mediterranean",
+    "seafood",
+    "grill"
+  ],
+  "cuisineTypes": [
+    "Greek",
+    "Mediterranean",
+    "Seafood",
+    "Grill"
+  ],
+  "location": {
+    "country": "Greece",
+    "island": "Thassos",
+    "locality": "Skala Kallirachis",
+    "area": "Near Central Square / harbour",
+    "address": "Skala Kallirachis 640 10, Thassos, Greece",
+    "latitude": null,
+    "longitude": null
+  },
+  "address": "Skala Kallirachis 640 10, Thassos, Greece",
+  "displayAddress": "Skala Kallirachis, Thassos, Greece",
+  "coordinates": {
+    "lat": null,
+    "lng": null
+  },
+  "phone": "+30 694 609 6719",
+  "links": {
+    "googleMaps": "https://www.google.com/maps/search/?api=1&query=Miltos%20Restaurant%2C%20Skala%20Kallirachis%20640%2010%2C%20Greece",
+    "website": null,
+    "facebook": null,
+    "instagram": null,
+    "booking": null,
+    "phone": null
+  },
+  "google": {
+    "rating": null,
+    "reviewCount": null,
+    "capturedAt": "2026-11-18",
+    "source": "user_provided_listing",
+    "userReportedReviewCount": 187,
+    "showReviewCount": false,
+    "liveUpdate": false,
+    "showIndividualReviews": false
+  },
+  "rating": null,
+  "ratingSource": "not_shown_due_to_inconsistent_platform_ratings_and_review_counts",
+  "price": {
+    "rangePerPersonEUR": [
+      15,
+      20
+    ],
+    "source": "user_provided_google_maps_snapshot",
+    "status": "indicative_unverified",
+    "showAsCurrent": false
+  },
+  "openingHours": {
+    "rawReported": {
+      "monday": "01:00–23:00",
+      "tuesday": "12:30–23:00",
+      "wednesday": "12:30–23:00",
+      "thursday": "12:30–23:00",
+      "friday": "12:30–23:00",
+      "saturday": "12:30–23:00",
+      "sunday": "13:00–23:00"
+    },
+    "source": "user_provided_google_maps_snapshot",
+    "status": "unverified_seasonal",
+    "showOnPublicPage": false,
+    "anomaly": "Monday 01:00 start may be a source typo; owner confirmation required."
+  },
+  "serviceOptions": [
+    "outdoor_seating",
+    "dine_in"
+  ],
+  "highlights": [
+    "fish_and_seafood",
+    "traditional_greek_dishes",
+    "generous_portions_reviewed"
+  ],
+  "popularFor": [
+    "lunch",
+    "dinner",
+    "solo_dining"
+  ],
+  "offerings": [
+    "beer",
+    "coffee",
+    "wine",
+    "spirits",
+    "small_plates",
+    "seafood",
+    "grilled_food"
+  ],
+  "diningOptions": [
+    "lunch",
+    "dinner",
+    "dessert",
+    "seating",
+    "table_service"
+  ],
+  "amenities": [
+    "toilet"
+  ],
+  "atmosphere": [
+    "casual",
+    "cosy",
+    "quiet_reported"
+  ],
+  "crowd": [
+    "groups",
+    "tourists",
+    "families"
+  ],
+  "planning": [
+    "accepts_reservations_reported"
+  ],
+  "payments": [
+    "credit_cards_reported",
+    "debit_cards_reported",
+    "nfc_payments_reported"
+  ],
+  "children": [
+    "good_for_kids"
+  ],
+  "parking": [
+    "free_street_parking_reported",
+    "free_parking_lot_reported"
+  ],
+  "accessibility": {
+    "reported": [],
+    "confirmedByOwner": false
+  },
+  "pets": [],
+  "features": [
+    "traditional_taverna",
+    "near_harbour",
+    "outdoor_seating",
+    "greek_food",
+    "seafood",
+    "grilled_fish",
+    "calamari"
+  ],
+  "heroImage": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+  "image": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+  "images": [
+    "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+    "images/Cafenea pe promenada mării(1).webp",
+    "images/Gyros cu cartofi, tzatziki și legume(1).webp",
+    "images/Calamar la grătar cu cartofi și salată(1).webp",
+    "images/Ambarcațiuni luxoase în portul albastru(1).webp",
+    "images/Terasa Kallirachi pe promenada marină(1).webp",
+    "images/Gyros grecesc cu tzatziki și cartofi(1).webp",
+    "images/Promenadă însorită cu palmieri și mare(1).webp",
+    "images/Budincă aurie cu brânză topită pe masă rustică(1).webp",
+    "images/Frigărui cu cartofi, orez și legume(1).webp",
+    "images/Palmieri pe promenada de coastă(1).webp"
+  ],
+  "galleryImages": [
+    "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+    "images/Cafenea pe promenada mării(1).webp",
+    "images/Gyros cu cartofi, tzatziki și legume(1).webp",
+    "images/Calamar la grătar cu cartofi și salată(1).webp",
+    "images/Ambarcațiuni luxoase în portul albastru(1).webp",
+    "images/Terasa Kallirachi pe promenada marină(1).webp",
+    "images/Gyros grecesc cu tzatziki și cartofi(1).webp",
+    "images/Promenadă însorită cu palmieri și mare(1).webp",
+    "images/Budincă aurie cu brânză topită pe masă rustică(1).webp",
+    "images/Frigărui cu cartofi, orez și legume(1).webp",
+    "images/Palmieri pe promenada de coastă(1).webp"
+  ],
+  "menuImages": [],
+  "menuFile": "menu.json",
+  "menus": {
+    "current": null,
+    "documentation": {
+      "file": "menu.json",
+      "source": "not_provided",
+      "showPricesPublicly": false
+    }
+  },
+  "reviews": {
+    "displayIndividualReviews": false,
+    "sourceRatingOnly": false,
+    "individualReviewTextsStored": false
+  },
+  "status": {
+    "content": "prepared_from_user_supplied_data",
+    "photoProvenance": "10_of_11_overlap_previous_restaurant_pending_review",
+    "photos": "awaiting_user_webp_files_and_attribution_review",
+    "menu": "not_provided",
+    "hours": "reported_unverified",
+    "published": false,
+    "featured": false,
+    "active": false
+  },
+  "partner": false,
+  "featured": false,
+  "active": false,
+  "lastPrepared": "2026-11-18",
+  "seo": {
+    "en": {
+      "title": "Miltos Restaurant – Greek Taverna in Skala Kallirachis | Thassos",
+      "description": "Traditional Greek taverna in Skala Kallirachis, near the harbour, known for fish, seafood, grilled dishes and a relaxed local atmosphere."
+    },
+    "ro": {
+      "title": "Miltos Restaurant – Tavernă grecească în Skala Kallirachis | Thassos",
+      "description": "Tavernă grecească tradițională în Skala Kallirachis, aproape de port, apreciată pentru pește, fructe de mare și preparate locale servite într-o atmosferă relaxată."
+    },
+    "el": {
+      "title": "Miltos Restaurant – Ελληνική ταβέρνα στη Σκάλα Καλλιράχης | Θάσος",
+      "description": "Παραδοσιακή ελληνική ταβέρνα στη Σκάλα Καλλιράχης, κοντά στο λιμάνι, με ψάρια, θαλασσινά, ψητά και χαλαρή ατμόσφαιρα."
+    },
+    "de": {
+      "title": "Miltos Restaurant – Griechische Taverne in Skala Kallirachis | Thassos",
+      "description": "Traditionelle griechische Taverne in Skala Kallirachis nahe dem Hafen mit Fisch, Meeresfrüchten, Grillgerichten und entspannter Atmosphäre."
+    },
+    "bg": {
+      "title": "Miltos Restaurant – Гръцка таверна в Скала Калирахис | Тасос",
+      "description": "Традиционна гръцка таверна в Скала Калирахис близо до пристанището, с риба, морски дарове, ястия на скара и спокойна атмосфера."
+    },
+    "sr": {
+      "title": "Miltos Restaurant – Grčka taverna u Skali Kalirahi | Tasos",
+      "description": "Tradicionalna grčka taverna u Skali Kalirahi, blizu luke, poznata po ribi, morskim plodovima, jelima sa roštilja i opuštenoj atmosferi."
+    }
+  },
+  "dataNotes": {
+    "photoOverlap": "10 of 11 uploaded photo files are byte-identical to media previously supplied for Cafe Pizza Restaurant Grill Kallirachi. They must not be assumed to depict Miltos.",
+    "hero": "The only non-overlapping food photo is used as provisional hero, pending provenance and publication permission.",
+    "coords": "Exact point not provided; do not reuse coordinates belonging to the other restaurant.",
+    "menu": "No Miltos menu image supplied. Do not invent item prices or publish food photographs as confirmed menu products.",
+    "hours": "The source shows an anomalous Monday opening time (01:00). Do not show current/open-now.",
+    "ratings": "The user provided a snapshot of 187 reviews; other platforms display conflicting counts/scores. No public rating or review counts.",
+    "phone": "Internal reference only; descriptions and preview omit telephone numbers; customer reservations are not wired."
+  }
+}

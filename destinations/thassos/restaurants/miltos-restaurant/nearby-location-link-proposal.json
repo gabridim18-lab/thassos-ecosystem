@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "purpose": "Optional Skala Kallirachis area listing; no beach association selected or applied",
+  "status": "proposal_only",
+  "target_area": "skala-kallirachis",
+  "target_beach_file": null,
+  "target_beach_slug": null,
+  "section": "restaurants",
+  "card": {
+    "id": "miltos-restaurant",
+    "slug": "miltos-restaurant",
+    "name": "Miltos Restaurant",
+    "category": "restaurants",
+    "data_path": "destinations/thassos/restaurants/miltos-restaurant/restaurant.json",
+    "lat": null,
+    "lng": null,
+    "cover": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+    "featured": false
+  },
+  "implementation_note": "Use the island restaurants directory and village/harbour area, not a beach association. Do not reuse the coordinates of Cafe Pizza Restaurant Grill Kallirachi."
+}

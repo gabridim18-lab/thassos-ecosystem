@@ -1,0 +1,46 @@
+{
+  "restaurantId": "black-aroma",
+  "preparedAt": "2026-11-19",
+  "sources": [
+    {
+      "type": "user_provided_google_maps_snapshot",
+      "receivedBy": "2026-11-19",
+      "fields": [
+        "name",
+        "address",
+        "phone",
+        "coordinates",
+        "hours_snapshot",
+        "price_band",
+        "reviews_count_snapshot",
+        "service_options",
+        "facilities"
+      ]
+    },
+    {
+      "type": "user_supplied_menu_photographs",
+      "sourceYear": 2021,
+      "count": 9,
+      "note": "Old menu reference only; prices intentionally not transcribed or displayed."
+    },
+    {
+      "type": "user_supplied_photos",
+      "receivedBy": "2026-11-19",
+      "count": 10,
+      "originalFormat": "png",
+      "binaryPhotosIncludedInZip": false,
+      "photoAttributionWarning": "Miltos Restaurant visible on one supplied burger photograph; held in manifest."
+    },
+    {
+      "type": "user_provided_description",
+      "receivedBy": "2026-11-19",
+      "note": "Editorial description rewritten for ecosystem in six languages."
+    },
+    {
+      "type": "user_provided_business_website",
+      "url": "https://blackaroma.gr/",
+      "status": "not_live_checked_during_this_package"
+    }
+  ],
+  "verificationPolicy": "No independent owner confirmation of current menu, opening hours, prices, image rights or customer reservation terms. Historic menu is not presented as current. No live review/rating claims."
+}

@@ -1,0 +1,43 @@
+{
+  "restaurantId": "miltos-restaurant",
+  "preparedAt": "2026-11-18",
+  "sources": [
+    {
+      "type": "user_provided_google_maps_snapshot",
+      "receivedBy": "2026-11-18",
+      "fields": [
+        "name",
+        "address",
+        "phone",
+        "hours_snapshot",
+        "price_band",
+        "reviews_count_snapshot",
+        "service_options",
+        "facilities",
+        "review_excerpt"
+      ]
+    },
+    {
+      "type": "user_supplied_photos",
+      "receivedBy": "2026-11-18",
+      "count": 11,
+      "originalFormat": "png",
+      "binaryPhotosIncludedInZip": false,
+      "overlapsPriorKallirachiPhotos": 10,
+      "photoAttributionConfirmed": false
+    },
+    {
+      "type": "public_secondary_crosscheck",
+      "checkedOn": "2026-11-18",
+      "url": "https://restaurantguru.com/Miltos-Restaurant-Skala-Kallirachis-2",
+      "note": "Supports Miltos identity, traditional seafood offering and location at Central Square; public rating count differs from user snapshot. No live rating shown."
+    },
+    {
+      "type": "public_secondary_crosscheck",
+      "checkedOn": "2026-11-18",
+      "url": "https://www.tripadvisor.com/Restaurant_Review-g12204344-d27963485-Reviews-Miltos_Taverna_ouzeri-Skala_Kallirachis_Thasos_Region_East_Macedonia_and_Thrac.html",
+      "note": "Separate listing in Skala Kallirachis under Miltos Taverna-ouzeri, Central Square."
+    }
+  ],
+  "verificationPolicy": "Do not publish photo provenance as confirmed, price points, live rating, current opening hours or a menu until they have been checked with the owner."
+}

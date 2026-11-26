@@ -1,0 +1,241 @@
+{
+  "restaurantId": "miltos-restaurant",
+  "updatedAt": "2026-11-18",
+  "photos": [
+    {
+      "order": 1,
+      "role": "setting",
+      "scope": "waterfront_area",
+      "originalFilename": "Cafenea pe promenada mării(1).png",
+      "expectedFilename": "Cafenea pe promenada mării(1).webp",
+      "file": "images/Cafenea pe promenada mării(1).webp",
+      "altEn": "Café table with cold coffees overlooking the small harbour",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 2,
+      "role": "food",
+      "scope": "food_unverified",
+      "originalFilename": "Gyros cu cartofi, tzatziki și legume(1).png",
+      "expectedFilename": "Gyros cu cartofi, tzatziki și legume(1).webp",
+      "file": "images/Gyros cu cartofi, tzatziki și legume(1).webp",
+      "altEn": "Gyros with fries, tzatziki, red onions and tomatoes",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 3,
+      "role": "food",
+      "scope": "food_unverified",
+      "originalFilename": "Calamar la grătar cu cartofi și salată(1).png",
+      "expectedFilename": "Calamar la grătar cu cartofi și salată(1).webp",
+      "file": "images/Calamar la grătar cu cartofi și salată(1).webp",
+      "altEn": "Grilled calamari with fries, lemon and salad",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 4,
+      "role": "setting",
+      "scope": "waterfront_area",
+      "originalFilename": "Ambarcațiuni luxoase în portul albastru(1).png",
+      "expectedFilename": "Ambarcațiuni luxoase în portul albastru(1).webp",
+      "file": "images/Ambarcațiuni luxoase în portul albastru(1).webp",
+      "altEn": "Yachts moored in the harbour of Skala Kallirachis",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 5,
+      "role": "setting",
+      "scope": "other_venue_sign_visible",
+      "originalFilename": "Terasa Kallirachi pe promenada marină(1).png",
+      "expectedFilename": "Terasa Kallirachi pe promenada marină(1).webp",
+      "file": "images/Terasa Kallirachi pe promenada marină(1).webp",
+      "altEn": "Kallirachi-branded restaurant terrace on the waterfront",
+      "sourceDimensions": {
+        "width": 1671,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 6,
+      "role": "food",
+      "scope": "food_unverified",
+      "originalFilename": "Gyros grecesc cu tzatziki și cartofi(1).png",
+      "expectedFilename": "Gyros grecesc cu tzatziki și cartofi(1).webp",
+      "file": "images/Gyros grecesc cu tzatziki și cartofi(1).webp",
+      "altEn": "Grilled gyros with chips and tzatziki",
+      "sourceDimensions": {
+        "width": 1671,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 7,
+      "role": "setting",
+      "scope": "waterfront_area",
+      "originalFilename": "Promenadă însorită cu palmieri și mare(1).png",
+      "expectedFilename": "Promenadă însorită cu palmieri și mare(1).webp",
+      "file": "images/Promenadă însorită cu palmieri și mare(1).webp",
+      "altEn": "Palm-lined waterfront promenade on Thassos",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 8,
+      "role": "food",
+      "scope": "food_unverified",
+      "originalFilename": "Budincă aurie cu brânză topită pe masă rustică(1).png",
+      "expectedFilename": "Budincă aurie cu brânză topită pe masă rustică(1).webp",
+      "file": "images/Budincă aurie cu brânză topită pe masă rustică(1).webp",
+      "altEn": "Oven-baked dish topped with cheese and tomatoes",
+      "sourceDimensions": {
+        "width": 1671,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 9,
+      "role": "food",
+      "scope": "food_unverified",
+      "originalFilename": "Frigărui cu cartofi, orez și legume(1).png",
+      "expectedFilename": "Frigărui cu cartofi, orez și legume(1).webp",
+      "file": "images/Frigărui cu cartofi, orez și legume(1).webp",
+      "altEn": "Grilled skewers with fries and rice",
+      "sourceDimensions": {
+        "width": 1671,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 10,
+      "role": "setting",
+      "scope": "waterfront_area",
+      "originalFilename": "Palmieri pe promenada de coastă(1).png",
+      "expectedFilename": "Palmieri pe promenada de coastă(1).webp",
+      "file": "images/Palmieri pe promenada de coastă(1).webp",
+      "altEn": "Promenade lined with palm trees and harbour views",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": true,
+      "photoAttribution": "needs_owner_or_user_confirmation",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    },
+    {
+      "order": 11,
+      "role": "food",
+      "scope": "user_supplied_miltos_new_photo",
+      "originalFilename": "Tavernă mediteraneană cu platou de fructe de mare.png",
+      "expectedFilename": "Tavernă mediteraneană cu platou de fructe de mare.webp",
+      "file": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+      "altEn": "Mixed seafood platter with fried fish, calamari, prawns and salad",
+      "sourceDimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "expectedFormat": "webp",
+      "includedInArchive": false,
+      "userWillPrepareAndCopy": true,
+      "identicalBinaryToPreviousKallirachiBatch": false,
+      "photoAttribution": "submitted_with_miltos_set_unverified",
+      "rightsToPublish": "not_independently_verified",
+      "shouldPublishAutomatically": false
+    }
+  ],
+  "counts": {
+    "submitted": 11,
+    "unique": 11,
+    "previousKallirachiBinaryDuplicates": 10,
+    "newInThisBatch": 1,
+    "expectedWebp": 11,
+    "includedInArchive": 0
+  },
+  "hero": "images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+  "heroStatus": "provisional_pending_attribution",
+  "preservedPhotoNamesExceptExtension": true,
+  "originalPhotosConvertedFrom": "png",
+  "optimizedPhotosFormat": "webp",
+  "imageNotes": "ALL 11 photo names are retained exactly as uploaded, including the (1) suffix. User converts the images and copies to images/. Ten photos are byte-for-byte identical to the prior Kallirachi batch; check correct ownership/association before public display.",
+  "expectedFolder": "destinations/thassos/restaurants/miltos-restaurant/images/"
+}

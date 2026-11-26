@@ -1,0 +1,361 @@
+{
+  "restaurantId": "black-aroma",
+  "restaurantName": "Black Aroma",
+  "sourceYear": 2021,
+  "sourceType": "user_supplied_menu_photos",
+  "status": "historical_illustrative_only",
+  "currentMenuAvailable": false,
+  "pricesConfirmed": false,
+  "publicMenuEnabled": false,
+  "publicPricesEnabled": false,
+  "currency": "EUR",
+  "displayPurpose": "curated_sample_of_past_menu_not_official_current_menu",
+  "displayNote": {
+    "ro": "Selecție orientativă dintr-un meniu mai vechi; preparatele pot varia.",
+    "en": "Illustrative selection from an older menu; items may change.",
+    "el": "Ενδεικτική επιλογή από παλαιότερο κατάλογο· οι επιλογές ενδέχεται να αλλάζουν.",
+    "de": "Unverbindliche Auswahl aus einer älteren Speisekarte; das Angebot kann variieren.",
+    "bg": "Примерен избор от по-старо меню; предложенията може да се променят.",
+    "sr": "Ilustrativan izbor iz starijeg menija; ponuda se može menjati."
+  },
+  "sections": [
+    {
+      "id": "coffee",
+      "title": {
+        "ro": "Cafea și băuturi calde",
+        "en": "Coffee & hot drinks",
+        "el": "Καφές και ζεστά ροφήματα",
+        "de": "Kaffee & Heißgetränke",
+        "bg": "Кафе и топли напитки",
+        "sr": "Kafa i topli napici"
+      },
+      "items": [
+        {
+          "name": "Greek coffee"
+        },
+        {
+          "name": "Espresso"
+        },
+        {
+          "name": "Filter coffee"
+        },
+        {
+          "name": "Cappuccino"
+        },
+        {
+          "name": "Frappé"
+        },
+        {
+          "name": "Freddo espresso"
+        },
+        {
+          "name": "Freddo cappuccino"
+        },
+        {
+          "name": "Hot chocolate"
+        },
+        {
+          "name": "Cold chocolate"
+        }
+      ]
+    },
+    {
+      "id": "breakfast",
+      "title": {
+        "ro": "Mic dejun și omlete",
+        "en": "Breakfast & omelettes",
+        "el": "Πρωινό και ομελέτες",
+        "de": "Frühstück & Omeletts",
+        "bg": "Закуска и омлети",
+        "sr": "Doručak i omleti"
+      },
+      "items": [
+        {
+          "name": "Continental breakfast"
+        },
+        {
+          "name": "Bread & honey"
+        },
+        {
+          "name": "Ham omelette"
+        },
+        {
+          "name": "Bacon omelette"
+        },
+        {
+          "name": "Vegetarian omelette"
+        },
+        {
+          "name": "Fried eggs"
+        }
+      ]
+    },
+    {
+      "id": "baguettes",
+      "title": {
+        "ro": "Baghete și sandvișuri",
+        "en": "Baguettes & sandwiches",
+        "el": "Μπαγκέτες και σάντουιτς",
+        "de": "Baguettes & Sandwiches",
+        "bg": "Багети и сандвичи",
+        "sr": "Bageti i sendviči"
+      },
+      "items": [
+        {
+          "name": "Ham & cheese baguette"
+        },
+        {
+          "name": "Greek baguette"
+        },
+        {
+          "name": "Deluxe baguette"
+        },
+        {
+          "name": "Vegetarian baguette"
+        },
+        {
+          "name": "Gyro baguette"
+        }
+      ]
+    },
+    {
+      "id": "pizza",
+      "title": {
+        "ro": "Pizza",
+        "en": "Pizza",
+        "el": "Πίτσα",
+        "de": "Pizza",
+        "bg": "Пица",
+        "sr": "Pica"
+      },
+      "items": [
+        {
+          "name": "Margherita pizza"
+        },
+        {
+          "name": "Gustosa pizza"
+        },
+        {
+          "name": "Greek pizza"
+        },
+        {
+          "name": "Special pizza"
+        },
+        {
+          "name": "Pizza Gyros"
+        }
+      ]
+    },
+    {
+      "id": "pasta",
+      "title": {
+        "ro": "Paste",
+        "en": "Pasta",
+        "el": "Ζυμαρικά",
+        "de": "Pasta",
+        "bg": "Паста",
+        "sr": "Testenina"
+      },
+      "items": [
+        {
+          "name": "Carbonara"
+        },
+        {
+          "name": "Napolitana"
+        },
+        {
+          "name": "Bolognese"
+        },
+        {
+          "name": "Spaghetti with butter"
+        },
+        {
+          "name": "Baked spaghetti"
+        }
+      ]
+    },
+    {
+      "id": "salads_sides",
+      "title": {
+        "ro": "Salate și garnituri",
+        "en": "Salads & sides",
+        "el": "Σαλάτες και συνοδευτικά",
+        "de": "Salate & Beilagen",
+        "bg": "Салати и гарнитури",
+        "sr": "Salate i prilozi"
+      },
+      "items": [
+        {
+          "name": "Traditional Greek salad"
+        },
+        {
+          "name": "Tuna salad"
+        },
+        {
+          "name": "Cheese salad"
+        },
+        {
+          "name": "Special feta baked in the oven"
+        }
+      ]
+    },
+    {
+      "id": "crepes",
+      "title": {
+        "ro": "Clătite dulci și sărate",
+        "en": "Sweet & savoury crepes",
+        "el": "Γλυκές και αλμυρές κρέπες",
+        "de": "Süße & herzhafte Crêpes",
+        "bg": "Сладки и солени палачинки",
+        "sr": "Slatke i slane palačinke"
+      },
+      "items": [
+        {
+          "name": "Chocolate crepe"
+        },
+        {
+          "name": "Chocolate & biscuit crepe"
+        },
+        {
+          "name": "Chocolate & banana crepe"
+        },
+        {
+          "name": "White chocolate crepe"
+        },
+        {
+          "name": "Bueno & Oreo crepe"
+        },
+        {
+          "name": "Ham & cheese savoury crepe"
+        },
+        {
+          "name": "Greek savoury crepe"
+        },
+        {
+          "name": "Vegetarian savoury crepe"
+        },
+        {
+          "name": "Gyro savoury crepe"
+        }
+      ]
+    },
+    {
+      "id": "waffles_ice_cream",
+      "title": {
+        "ro": "Waffles și înghețată",
+        "en": "Waffles & ice cream",
+        "el": "Βάφλες και παγωτό",
+        "de": "Waffeln & Eis",
+        "bg": "Гофрети и сладолед",
+        "sr": "Vafli i sladoled"
+      },
+      "items": [
+        {
+          "name": "Chocolate waffle"
+        },
+        {
+          "name": "Chocolate & banana waffle"
+        },
+        {
+          "name": "White chocolate waffle"
+        },
+        {
+          "name": "Bueno & Oreo waffle"
+        },
+        {
+          "name": "Ice cream"
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "title": {
+        "ro": "Băuturi reci",
+        "en": "Cold drinks",
+        "el": "Κρύα ροφήματα",
+        "de": "Kalte Getränke",
+        "bg": "Студени напитки",
+        "sr": "Hladna pića"
+      },
+      "items": [
+        {
+          "name": "Soft drinks"
+        },
+        {
+          "name": "Fruit juices"
+        },
+        {
+          "name": "Homemade lemonade"
+        },
+        {
+          "name": "Iced tea"
+        },
+        {
+          "name": "Smoothies"
+        },
+        {
+          "name": "Milkshakes"
+        },
+        {
+          "name": "Beer"
+        },
+        {
+          "name": "Wine"
+        }
+      ]
+    },
+    {
+      "id": "cocktails",
+      "title": {
+        "ro": "Cocktailuri",
+        "en": "Cocktails",
+        "el": "Κοκτέιλ",
+        "de": "Cocktails",
+        "bg": "Коктейли",
+        "sr": "Kokteli"
+      },
+      "items": [
+        {
+          "name": "Mojito"
+        },
+        {
+          "name": "Pink Panther"
+        },
+        {
+          "name": "White Lady"
+        },
+        {
+          "name": "Tequila Sunrise"
+        },
+        {
+          "name": "Daiquiri"
+        },
+        {
+          "name": "Gin Fizz"
+        },
+        {
+          "name": "Cuba Libre"
+        },
+        {
+          "name": "Piña Colada"
+        },
+        {
+          "name": "Long Island"
+        },
+        {
+          "name": "Margarita"
+        },
+        {
+          "name": "Amaretto Sour"
+        }
+      ]
+    }
+  ],
+  "products": [],
+  "notes": "All prices intentionally omitted. Items were transcribed selectively from user-supplied photos attributed to a 2021 menu; never state these are guaranteed available. Do not activate an ordering system or current menu without owner approval.",
+  "ordering": {
+    "enabled": false,
+    "ordersOnSunbeds": false,
+    "onlinePayments": false
+  }
+}
