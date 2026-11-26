@@ -1,12 +1,12 @@
 {
   "schema_version": "thassos-social-catalog/v1",
-  "generated_at": "2026-11-16T12:40:20+00:00",
+  "generated_at": "2026-11-26T13:32:53+00:00",
   "source": {
     "repository": "gabridim18-lab/thassos-ecosystem",
     "ref": "main",
-    "commit": "9769b2dbd3facd72e853533ab1f49fb2c4ad0378"
+    "commit": "39eb7ee63b28796cddc482fdac4414042aca9561"
   },
-  "total": 93,
+  "total": 95,
   "counts": {
     "accommodations": 2,
     "areas": 18,
@@ -16,7 +16,7 @@
     "heritage": 1,
     "local-eats-drinks": 1,
     "religious-sites": 1,
-    "restaurants": 5,
+    "restaurants": 7,
     "services": 2
   },
   "items": [
@@ -9137,6 +9137,132 @@
       }
     },
     {
+      "id": "black-aroma",
+      "slug": "black-aroma",
+      "category": "restaurants",
+      "subcategory": "cafe-restaurant",
+      "name": "Black Aroma",
+      "area_slug": null,
+      "beach_slug": null,
+      "coordinates": {
+        "lat": 40.70826007280236,
+        "lng": 24.53427507333826
+      },
+      "source_file": "destinations/thassos/restaurants/black-aroma/restaurant.json",
+      "publish_ready": false,
+      "photo_rights_confirmed": false,
+      "photos_available": 10,
+      "photos_declared": 10,
+      "images": [
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Cafeneaua Black Aroma în lumină caldă.webp",
+          "filename": "Cafeneaua Black Aroma în lumină caldă.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Clătite triunghiulare cu ciocolată și banane.webp",
+          "filename": "Clătite triunghiulare cu ciocolată și banane.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Coșuleț crocant cu nuggets și sosuri.webp",
+          "filename": "Coșuleț crocant cu nuggets și sosuri.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Interiorul cafenelei Black Aroma.webp",
+          "filename": "Interiorul cafenelei Black Aroma.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Masă de cafenea cu burger și cartofi prăjiți.webp",
+          "filename": "Masă de cafenea cu burger și cartofi prăjiți.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Masă îmbelșugată cu pizza și delicii crocante.webp",
+          "filename": "Masă îmbelșugată cu pizza și delicii crocante.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Pizza artizanală cu brânză topită.webp",
+          "filename": "Pizza artizanală cu brânză topită.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Salată rustică cu pui și crutoane.webp",
+          "filename": "Salată rustică cu pui și crutoane.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Terasa Black Aroma în lumina mediteraneană.webp",
+          "filename": "Terasa Black Aroma în lumina mediteraneană.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/black-aroma/images/Terasă însorită la malul mării.webp",
+          "filename": "Terasă însorită la malul mării.webp",
+          "available": true
+        }
+      ],
+      "translations": {
+        "ro": {
+          "name": "Black Aroma",
+          "tagline": "",
+          "summary": "Cafenea și restaurant în Skala Kallirachis, cu cafea, pizza, clătite, preparate pentru brunch și cocktailuri, într-un cadru relaxat aproape de mare.",
+          "description": "În Skala Kallirachis, pe coasta de vest a insulei Thassos, Black Aroma îmbină atmosfera unei cafenele primitoare cu opțiunile unui restaurant pentru întreaga zi. Terasa deschisă, mobilierul confortabil și interiorul contemporan oferă locuri plăcute pentru o pauză la cafea, un prânz lejer sau o întâlnire seara, la mică distanță de promenada de lângă mare.\n\nOferta prezentată în materialele localului include cafea grecească, espresso, cappuccino, frappé, mic dejun și brunch, omlete, baghete, pizza, paste, salate și gustări. Pentru ceva dulce, apar în selecție clătite, waffles, înghețată și deserturi, iar pentru o seară relaxată există băuturi și cocktailuri. Preparatele și disponibilitatea lor pot varia în timp.\n\nCu locuri atât în interior, cât și pe terasă, Black Aroma poate fi o oprire potrivită pentru cupluri, familii sau grupuri de prieteni care explorează Skala Kallirachis — de la prima cafea a dimineții până la o gustare ori o băutură spre seară.",
+          "social_caption": "",
+          "seo_title": "Black Aroma | Skala Kallirachis, Thassos",
+          "seo_description": "Cafenea și restaurant în Skala Kallirachis, cu cafea, pizza, clătite, preparate pentru brunch și cocktailuri, într-un cadru relaxat aproape de mare."
+        },
+        "en": {
+          "name": "Black Aroma",
+          "tagline": "",
+          "summary": "All-day café and restaurant in Skala Kallirachis for coffee, pizza, crepes, brunch favourites and cocktails in a relaxed setting near the sea.",
+          "description": "In Skala Kallirachis on the west coast of Thassos, Black Aroma brings together the easy-going feel of a neighbourhood café and the variety of an all-day restaurant. Its open-air terrace, comfortable seating and contemporary interior make it an inviting place for a morning coffee, a casual meal or an evening with friends, close to the waterfront promenade.\n\nThe venue’s available menu material features Greek coffee, espresso, cappuccino and frappé alongside breakfast and brunch dishes, omelettes, baguettes, pizza, pasta, salads and light bites. Sweet choices include crepes, waffles, ice cream and desserts, while drinks and cocktails complete the café-bar experience. Selections and availability may change over time.\n\nWith indoor seating and a welcoming terrace, Black Aroma suits couples, families and friends taking a break while exploring Skala Kallirachis — whether for a first coffee, an easy lunch or a refreshing drink later in the day.",
+          "social_caption": "",
+          "seo_title": "Black Aroma | Skala Kallirachis, Thassos",
+          "seo_description": "All-day café and restaurant in Skala Kallirachis for coffee, pizza, crepes, brunch favourites and cocktails in a relaxed setting near the sea."
+        },
+        "el": {
+          "name": "Black Aroma",
+          "tagline": "",
+          "summary": "Καφέ και εστιατόριο όλη την ημέρα στη Σκάλα Καλλιράχης, με καφέ, πίτσα, κρέπες, επιλογές brunch και κοκτέιλ κοντά στη θάλασσα.",
+          "description": "Στη Σκάλα Καλλιράχης, στη δυτική ακτή της Θάσου, το Black Aroma συνδυάζει τη χαλαρή ατμόσφαιρα ενός καφέ με τις επιλογές ενός εστιατορίου για όλη την ημέρα. Η υπαίθρια βεράντα, τα άνετα καθίσματα και ο σύγχρονος εσωτερικός χώρος δημιουργούν ένα φιλόξενο περιβάλλον για πρωινό καφέ, ένα ελαφρύ γεύμα ή μια βραδινή συνάντηση, κοντά στον παραλιακό πεζόδρομο.\n\nΣτο διαθέσιμο υλικό του καταλόγου παρουσιάζονται ελληνικός καφές, εσπρέσο, καπουτσίνο και φραπέ, καθώς και επιλογές πρωινού και brunch, ομελέτες, μπαγκέτες, πίτσα, ζυμαρικά, σαλάτες και σνακ. Για κάτι γλυκό υπάρχουν κρέπες, βάφλες, παγωτό και επιδόρπια, ενώ η ποικιλία συμπληρώνεται από ποτά και κοκτέιλ. Οι επιλογές και η διαθεσιμότητα ενδέχεται να αλλάζουν.\n\nΜε θέσεις μέσα και έξω, το Black Aroma είναι μια ευχάριστη στάση για ζευγάρια, οικογένειες και παρέες που ανακαλύπτουν τη Σκάλα Καλλιράχης, από τον πρωινό καφέ έως ένα χαλαρό ποτό το βράδυ.",
+          "social_caption": "",
+          "seo_title": "Black Aroma | Σκάλα Καλλιράχης, Θάσος",
+          "seo_description": "Καφέ και εστιατόριο όλη την ημέρα στη Σκάλα Καλλιράχης, με καφέ, πίτσα, κρέπες, επιλογές brunch και κοκτέιλ κοντά στη θάλασσα."
+        },
+        "de": {
+          "name": "Black Aroma",
+          "tagline": "",
+          "summary": "Ganztägiges Café und Restaurant in Skala Kallirachis mit Kaffee, Pizza, Crêpes, Brunch und Cocktails in Meeresnähe.",
+          "description": "In Skala Kallirachis an der Westküste von Thassos verbindet Black Aroma die entspannte Atmosphäre eines Cafés mit der Auswahl eines ganztägig geöffneten Restaurants. Die Außenterrasse, bequeme Sitzplätze und der modern gestaltete Innenbereich laden zum Morgenkaffee, zu einem unkomplizierten Essen oder zu einem Treffen am Abend ein, unweit der Uferpromenade.\n\nDie verfügbaren Menüunterlagen zeigen griechischen Kaffee, Espresso, Cappuccino und Frappé sowie Frühstücks- und Brunchgerichte, Omeletts, Baguettes, Pizza, Pasta, Salate und Snacks. Wer es süß mag, findet Crêpes, Waffeln, Eis und Desserts; dazu kommen Getränke und Cocktails. Auswahl und Verfügbarkeit können sich mit der Zeit ändern.\n\nMit Sitzplätzen drinnen und draußen ist Black Aroma ein angenehmer Zwischenstopp für Paare, Familien und Freundesgruppen, die Skala Kallirachis entdecken – vom ersten Kaffee bis zu einem entspannten Getränk am Abend.",
+          "social_caption": "",
+          "seo_title": "Black Aroma | Skala Kallirachis, Thassos",
+          "seo_description": "Ganztägiges Café und Restaurant in Skala Kallirachis mit Kaffee, Pizza, Crêpes, Brunch und Cocktails in Meeresnähe."
+        },
+        "bg": {
+          "name": "Black Aroma",
+          "tagline": "",
+          "summary": "Кафене и ресторант за целия ден в Скала Калирахис с кафе, пица, палачинки, брънч и коктейли близо до морето.",
+          "description": "В Скала Калирахис, на западния бряг на Тасос, Black Aroma съчетава спокойната атмосфера на кафене с разнообразието на ресторант за целия ден. Откритата тераса, удобните места за сядане и модерният интериор го превръщат в приятно място за сутрешно кафе, непринуден обяд или вечерна среща с приятели, недалеч от крайбрежната алея.\n\nВ наличните материали от менюто са представени гръцко кафе, еспресо, капучино и фрапе, както и закуски и брънч, омлети, багети, пици, паста, салати и леки хапвания. За любителите на сладкото има палачинки, гофрети, сладолед и десерти, а напитките и коктейлите допълват преживяването. Изборът и наличността могат да се променят.\n\nС места на закрито и открито Black Aroma е удобна спирка за двойки, семейства и приятели, които разглеждат Скала Калирахис – от първото кафе до спокойна вечерна напитка.",
+          "social_caption": "",
+          "seo_title": "Black Aroma | Скала Калирахис, Тасос",
+          "seo_description": "Кафене и ресторант за целия ден в Скала Калирахис с кафе, пица, палачинки, брънч и коктейли близо до морето."
+        },
+        "sr": {
+          "name": "Black Aroma",
+          "tagline": "",
+          "summary": "Kafić i restoran tokom celog dana u Skali Kalirahi, sa kafom, picom, palačinkama, brunč jelima i koktelima blizu mora.",
+          "description": "U Skali Kalirahi, na zapadnoj obali Tasosa, Black Aroma spaja opuštenu atmosferu kafića sa raznovrsnom ponudom restorana tokom celog dana. Otvorena terasa, udobna sedišta i savremeno uređen enterijer prijatni su za jutarnju kafu, lagani obrok ili večernje druženje, nedaleko od šetališta uz more.\n\nU dostupnim materijalima sa menija nalaze se grčka kafa, espreso, kapućino i frape, kao i doručak i brunč, omleti, bageti, pice, testenina, salate i užine. Za ljubitelje slatkiša tu su palačinke, vafli, sladoled i deserti, dok pića i kokteli zaokružuju ponudu. Izbor i dostupnost mogu se menjati.\n\nSa mestima u zatvorenom i na terasi, Black Aroma je prijatna stanica za parove, porodice i prijatelje koji istražuju Skalu Kalirahi — od prve jutarnje kafe do opuštenog pića uveče.",
+          "social_caption": "",
+          "seo_title": "Black Aroma | Skala Kalirahi, Tasos",
+          "seo_description": "Kafić i restoran tokom celog dana u Skali Kalirahi, sa kafom, picom, palačinkama, brunč jelima i koktelima blizu mora."
+        }
+      }
+    },
+    {
       "id": "cafe-pizza-restaurant-grill-kallirachi",
       "slug": "cafe-pizza-restaurant-grill-kallirachi",
       "category": "restaurants",
@@ -9385,6 +9511,137 @@
           "social_caption": "",
           "seo_title": "",
           "seo_description": ""
+        }
+      }
+    },
+    {
+      "id": "miltos-restaurant",
+      "slug": "miltos-restaurant",
+      "category": "restaurants",
+      "subcategory": "traditional-greek-taverna",
+      "name": "Miltos Restaurant",
+      "area_slug": null,
+      "beach_slug": null,
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "source_file": "destinations/thassos/restaurants/miltos-restaurant/restaurant.json",
+      "publish_ready": false,
+      "photo_rights_confirmed": false,
+      "photos_available": 11,
+      "photos_declared": 11,
+      "images": [
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Ambarcațiuni luxoase în portul albastru(1).webp",
+          "filename": "Ambarcațiuni luxoase în portul albastru(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Budincă aurie cu brânză topită pe masă rustică(1).webp",
+          "filename": "Budincă aurie cu brânză topită pe masă rustică(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Cafenea pe promenada mării(1).webp",
+          "filename": "Cafenea pe promenada mării(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Calamar la grătar cu cartofi și salată(1).webp",
+          "filename": "Calamar la grătar cu cartofi și salată(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Frigărui cu cartofi, orez și legume(1).webp",
+          "filename": "Frigărui cu cartofi, orez și legume(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Gyros cu cartofi, tzatziki și legume(1).webp",
+          "filename": "Gyros cu cartofi, tzatziki și legume(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Gyros grecesc cu tzatziki și cartofi(1).webp",
+          "filename": "Gyros grecesc cu tzatziki și cartofi(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Palmieri pe promenada de coastă(1).webp",
+          "filename": "Palmieri pe promenada de coastă(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Promenadă însorită cu palmieri și mare(1).webp",
+          "filename": "Promenadă însorită cu palmieri și mare(1).webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Tavernă mediteraneană cu platou de fructe de mare.webp",
+          "filename": "Tavernă mediteraneană cu platou de fructe de mare.webp",
+          "available": true
+        },
+        {
+          "path": "destinations/thassos/restaurants/miltos-restaurant/images/Terasa Kallirachi pe promenada marină(1).webp",
+          "filename": "Terasa Kallirachi pe promenada marină(1).webp",
+          "available": true
+        }
+      ],
+      "translations": {
+        "ro": {
+          "name": "Miltos Restaurant",
+          "tagline": "",
+          "summary": "Tavernă grecească tradițională în Skala Kallirachis, aproape de port, apreciată pentru pește, fructe de mare și preparate locale servite într-o atmosferă relaxată.",
+          "description": "În satul Skala Kallirachis, pe coasta vestică a insulei Thassos, Miltos Restaurant păstrează farmecul unei taverne grecești autentice. Situat aproape de piața centrală și de micul port, este un loc potrivit pentru un prânz fără grabă sau o cină în aer liber, cu atmosfera liniștită a satului și priveliști spre zona portuară.\n\nBucătăria pune accent pe preparate grecești și mediteraneene, cu pește, fructe de mare, calamari, caracatiță și specialități la grătar. Oaspeții au remarcat porțiile generoase, peștii mici prăjiți și preparate tradiționale precum soutzoukakia. O masă aici poate fi completată de o salată grecească și un pahar de vin, în ritmul tihnit al unei vacanțe pe insulă.\n\nMiltos este o alegere plăcută pentru familii, cupluri și grupuri de prieteni care preferă ospitalitatea unei taverne de sat. Restaurantul se află în apropierea portului, nu direct pe nisipul unei plaje.",
+          "social_caption": "",
+          "seo_title": "Miltos Restaurant – Tavernă grecească în Skala Kallirachis | Thassos",
+          "seo_description": "Tavernă grecească tradițională în Skala Kallirachis, aproape de port, apreciată pentru pește, fructe de mare și preparate locale servite într-o atmosferă relaxată."
+        },
+        "en": {
+          "name": "Miltos Restaurant",
+          "tagline": "",
+          "summary": "Traditional Greek taverna in Skala Kallirachis, near the harbour, known for fish, seafood, grilled dishes and a relaxed local atmosphere.",
+          "description": "In the village of Skala Kallirachis on the western coast of Thassos, Miltos Restaurant captures the welcoming spirit of a traditional Greek taverna. Set near the central square and small harbour, it is an inviting stop for a leisurely lunch or an open-air dinner, with a peaceful village atmosphere and views towards the waterfront.\n\nThe cuisine focuses on Greek and Mediterranean favourites, particularly fish, seafood, calamari, octopus and grilled dishes. Guests have praised the generous portions, crispy small fried fish and traditional specialities such as soutzoukakia. Pair your meal with a Greek salad or a glass of wine and enjoy an easy-going island dining experience.\n\nWith its friendly, informal setting, Miltos suits families, couples and groups of friends looking for genuine local flavours. It is close to the harbour rather than directly on a sandy beach.",
+          "social_caption": "",
+          "seo_title": "Miltos Restaurant – Greek Taverna in Skala Kallirachis | Thassos",
+          "seo_description": "Traditional Greek taverna in Skala Kallirachis, near the harbour, known for fish, seafood, grilled dishes and a relaxed local atmosphere."
+        },
+        "el": {
+          "name": "Μίλτος Restaurant",
+          "tagline": "",
+          "summary": "Παραδοσιακή ελληνική ταβέρνα στη Σκάλα Καλλιράχης, κοντά στο λιμάνι, με ψάρια, θαλασσινά, ψητά και χαλαρή ατμόσφαιρα.",
+          "description": "Στη Σκάλα Καλλιράχης, στη δυτική πλευρά της Θάσου, το Miltos Restaurant προσφέρει τη ζεστή αίσθηση μιας παραδοσιακής ελληνικής ταβέρνας. Βρίσκεται κοντά στην κεντρική πλατεία και το μικρό λιμάνι και αποτελεί ευχάριστη επιλογή για ένα χαλαρό μεσημεριανό γεύμα ή δείπνο σε εξωτερικό χώρο, με την ήρεμη ατμόσφαιρα του χωριού και θέα προς το λιμάνι.\n\nΟι γεύσεις του βασίζονται στην ελληνική και μεσογειακή κουζίνα, με έμφαση στα ψάρια, τα θαλασσινά, τα καλαμάρια, το χταπόδι και τα ψητά. Οι επισκέπτες αναφέρουν γενναιόδωρες μερίδες, τηγανητά μικρά ψάρια και παραδοσιακές επιλογές όπως τα σουτζουκάκια. Μια χωριάτικη σαλάτα ή ένα ποτήρι κρασί συμπληρώνουν όμορφα το γεύμα.\n\nΗ ανεπιτήδευτη φιλοξενία του το καθιστά καλή επιλογή για οικογένειες, ζευγάρια και παρέες που αναζητούν αυθεντικές γεύσεις. Το εστιατόριο βρίσκεται κοντά στο λιμάνι και όχι απευθείας πάνω σε αμμώδη παραλία.",
+          "social_caption": "",
+          "seo_title": "Miltos Restaurant – Ελληνική ταβέρνα στη Σκάλα Καλλιράχης | Θάσος",
+          "seo_description": "Παραδοσιακή ελληνική ταβέρνα στη Σκάλα Καλλιράχης, κοντά στο λιμάνι, με ψάρια, θαλασσινά, ψητά και χαλαρή ατμόσφαιρα."
+        },
+        "de": {
+          "name": "Miltos Restaurant",
+          "tagline": "",
+          "summary": "Traditionelle griechische Taverne in Skala Kallirachis nahe dem Hafen mit Fisch, Meeresfrüchten, Grillgerichten und entspannter Atmosphäre.",
+          "description": "Im Dorf Skala Kallirachis an der Westküste von Thassos vermittelt das Miltos Restaurant den Charme einer traditionellen griechischen Taverne. In der Nähe des zentralen Platzes und des kleinen Hafens gelegen, lädt es zu einem gemütlichen Mittagessen oder Abendessen im Freien ein – mit ruhiger Dorfatmosphäre und Blick in Richtung Hafen.\n\nDie Küche bietet griechische und mediterrane Spezialitäten, vor allem Fisch, Meeresfrüchte, Calamari, Oktopus und Gegrilltes. Gäste heben die großzügigen Portionen, kleine frittierte Fische und klassische Gerichte wie Soutzoukakia hervor. Ein griechischer Salat oder ein Glas Wein passen gut zu einem entspannten Essen auf der Insel.\n\nDank seiner ungezwungenen, freundlichen Atmosphäre eignet sich Miltos für Familien, Paare und Freundesgruppen, die authentische lokale Küche schätzen. Das Restaurant liegt in Hafennähe und nicht unmittelbar an einem Sandstrand.",
+          "social_caption": "",
+          "seo_title": "Miltos Restaurant – Griechische Taverne in Skala Kallirachis | Thassos",
+          "seo_description": "Traditionelle griechische Taverne in Skala Kallirachis nahe dem Hafen mit Fisch, Meeresfrüchten, Grillgerichten und entspannter Atmosphäre."
+        },
+        "bg": {
+          "name": "Miltos Restaurant",
+          "tagline": "",
+          "summary": "Традиционна гръцка таверна в Скала Калирахис близо до пристанището, с риба, морски дарове, ястия на скара и спокойна атмосфера.",
+          "description": "В селището Скала Калирахис, на западния бряг на Тасос, Miltos Restaurant предлага гостоприемната атмосфера на традиционна гръцка таверна. Намира се близо до централния площад и малкото пристанище и е приятно място за спокоен обяд или вечеря на открито, с гледка към крайбрежната зона.\n\nКухнята включва гръцки и средиземноморски специалитети, с акцент върху риба, морски дарове, калмари, октопод и ястия на скара. Посетителите често споменават щедрите порции, дребната пържена риба и традиционни ястия като судзукакия. Гръцка салата или чаша вино допълват приятната атмосфера на островната почивка.\n\nС непринуденото си обслужване Miltos е добър избор за семейства, двойки и приятелски компании, които търсят автентични местни вкусове. Ресторантът е близо до пристанището, а не непосредствено на пясъчен плаж.",
+          "social_caption": "",
+          "seo_title": "Miltos Restaurant – Гръцка таверна в Скала Калирахис | Тасос",
+          "seo_description": "Традиционна гръцка таверна в Скала Калирахис близо до пристанището, с риба, морски дарове, ястия на скара и спокойна атмосфера."
+        },
+        "sr": {
+          "name": "Miltos Restaurant",
+          "tagline": "",
+          "summary": "Tradicionalna grčka taverna u Skali Kalirahi, blizu luke, poznata po ribi, morskim plodovima, jelima sa roštilja i opuštenoj atmosferi.",
+          "description": "U mestu Skala Kalirahi, na zapadnoj obali Tasosa, Miltos Restaurant čuva šarm tradicionalne grčke taverne. Nalazi se blizu centralnog trga i male luke, pa je prijatno mesto za lagani ručak ili večeru na otvorenom, uz mirnu atmosferu sela i pogled prema luci.\n\nPonuda se oslanja na grčku i mediteransku kuhinju, posebno na ribu, morske plodove, lignje, hobotnicu i specijalitete sa roštilja. Gosti često pohvaljuju obilne porcije, sitnu prženu ribu i tradicionalna jela poput suzoukakije. Uz grčku salatu ili čašu vina obrok postaje pravi mali doživljaj ostrva.\n\nZbog srdačne i neformalne atmosfere Miltos je dobar izbor za porodice, parove i prijatelje koji žele autentične lokalne ukuse. Restoran se nalazi blizu luke, ali ne direktno na peščanoj plaži.",
+          "social_caption": "",
+          "seo_title": "Miltos Restaurant – Grčka taverna u Skali Kalirahi | Tasos",
+          "seo_description": "Tradicionalna grčka taverna u Skali Kalirahi, blizu luke, poznata po ribi, morskim plodovima, jelima sa roštilja i opuštenoj atmosferi."
         }
       }
     },
